@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Jak jsme v Chytrém trenérovi stavěli tréninkový plán, který vidí i jídlo a váhu](https://dev.to/jpuidev/jak-jsme-v-chytrem-trenerovi-staveli-treninkovy-plan-ktery-vidi-i-jidlo-a-vahu-4hmi)
-- [Twenty-Seven Days Later: Juniper&#39;s Salt Minion ID Flaw Is Now Exploited](https://dev.to/damiano_builds/twenty-seven-days-later-junipers-salt-minion-id-flaw-is-now-exploited-3eaa)
-- [What &#39;Privacy-First&#39; Image Tooling Actually Means &lpar;and What It Doesn&#39;t Protect You From&rpar;](https://dev.to/gpszxtzys_07fba0736e6ecac/what-privacy-first-image-tooling-actually-means-and-what-it-doesnt-protect-you-from-36hl)
-- [Atom Zero 2.3.0: knows its name, refuses less](https://dev.to/mycute_97b39c4e34027570f9/atom-zero-230-knows-its-name-refuses-less-3lbe)
+- [Recruiters Are Now Being Hired to Use AI on You](https://dev.to/mobiusenginejobs/recruiters-are-now-being-hired-to-use-ai-on-you-49pj)
+- [validation-br 2.2: suporte nativo ao Standard Schema v1, método .redact&lpar;&rpar; para LGPD e 16 integrações prontas](https://dev.to/klawdyo/validation-br-22-suporte-nativo-ao-standard-schema-v1-metodo-redact-para-lgpd-e-16-go1)
+- [Kleinunternehmer und E-Rechnung: was § 19 UStG ab 2027 wirklich bedeutet](https://dev.to/erechnung-ki/kleinunternehmer-und-e-rechnung-was-ss-19-ustg-ab-2027-wirklich-bedeutet-5f0b)
+- [Our weather video ran 99.6 seconds. Our own rule says 60–90. So Thanksgiving got no weather video.](https://dev.to/matthew_douglas_2fa684680/our-weather-video-ran-996-seconds-our-own-rule-says-60-90-so-thanksgiving-got-no-weather-video-45gg)
 <!-- BLOG-POST-LIST:END -->
 
 
