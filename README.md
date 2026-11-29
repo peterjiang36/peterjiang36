@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Dynatrace API token: troubleshooting scopes and 401 and 403 errors &lpar;OTLP, API v2&rpar;](https://dev.to/spanobserver/dynatrace-api-token-troubleshooting-scopes-and-401-and-403-errors-otlp-api-v2-4lmm)
-- [Why Naive Cohort Survival Queries Hallucinate a 40% Risk Drop &lpar;Plus Landmarking in Python&rpar;](https://dev.to/yotta-fish/why-naive-cohort-survival-queries-hallucinate-a-40-risk-drop-plus-landmarking-in-python-32ao)
-- [What a forward deployed engineer does after the demo](https://dev.to/daniilshakhovskiy/what-a-forward-deployed-engineer-does-after-the-demo-2lp9)
-- [Self-Host Homepage Dashboard with Docker Compose](https://dev.to/gongkang/self-host-homepage-dashboard-with-docker-compose-5glm)
+- [Sending SMS One-Time Passwords — Suppression Before Developer Login API Retries](https://dev.to/orlandojohansson7621/sending-sms-one-time-passwords-suppression-before-developer-login-api-retries-3lj7)
+- [The Transaction Isn&#39;t Finished When You Click Swap: Designing Better Crypto Experiences on TRON](https://dev.to/coindesk_news/the-transaction-isnt-finished-when-you-click-swap-designing-better-crypto-experiences-on-tron-3ld7)
+- [Background Job Error Capture Explained &lpar;Cron Worker Evidence for Scheduled Imports&rpar;](https://dev.to/yukikobayashi880/background-job-error-capture-explained-cron-worker-evidence-for-scheduled-imports-2i8h)
+- [LibreDWG is a library inventory problem before an exposure count](https://dev.to/onaeiuspkz/libredwg-is-a-library-inventory-problem-before-an-exposure-count-e18)
 <!-- BLOG-POST-LIST:END -->
 
 
