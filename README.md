@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [AWS Network Firewall internet firewall mode: rethinking VPC egress](https://dev.to/arslan578/aws-network-firewall-internet-firewall-mode-rethinking-vpc-egress-5adk)
-- [How much does a serverless GPU cost compared with a VM?](https://dev.to/viswaretas_kotra/how-much-does-a-serverless-gpu-cost-compared-with-a-vm-4cpn)
-- [Emailing an EPUB to Kindle Only Works If Two Addresses Match](https://dev.to/tieli_liao_33e14817c86328/emailing-an-epub-to-kindle-only-works-if-two-addresses-match-ik7)
-- [Nightmare Mode on Linux: Simulating Disk Failures to Test Your App with strace, dm-flakey and dm-error](https://dev.to/eme_gug_0821b41b948be6516/nightmare-mode-on-linux-simulating-disk-failures-to-test-your-app-with-strace-dm-flakey-and-3ld4)
+- [I Broke My AWS CI/CD Pipeline 6 Times. One Failure Was Chrome&#39;s Fault.](https://dev.to/shadow_scribe_a39af3d80a2/i-broke-my-aws-cicd-pipeline-6-times-one-failure-was-chromes-fault-4f6k)
+- [NonoDB in practice #1: expiring invite tokens without Redis or cron](https://dev.to/gendus/nonodb-in-practice-1-expiring-invite-tokens-without-redis-or-cron-4hol)
+- [Rounds and fog: how I made Claude Code lead a brainstorm without drowning me in questions](https://dev.to/pavelvod/rounds-and-fog-how-i-made-claude-code-lead-a-brainstorm-without-drowning-me-in-questions-47hk)
+- [🚀 How to Host a Scalable Web Application on AWS?](https://dev.to/raj_goud_505780164daa76b7/how-to-host-a-scalable-web-application-on-aws-2l42)
 <!-- BLOG-POST-LIST:END -->
 
 
