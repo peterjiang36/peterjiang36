@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Recruiters Are Now Being Hired to Use AI on You](https://dev.to/mobiusenginejobs/recruiters-are-now-being-hired-to-use-ai-on-you-49pj)
-- [validation-br 2.2: suporte nativo ao Standard Schema v1, método .redact&lpar;&rpar; para LGPD e 16 integrações prontas](https://dev.to/klawdyo/validation-br-22-suporte-nativo-ao-standard-schema-v1-metodo-redact-para-lgpd-e-16-go1)
-- [Kleinunternehmer und E-Rechnung: was § 19 UStG ab 2027 wirklich bedeutet](https://dev.to/erechnung-ki/kleinunternehmer-und-e-rechnung-was-ss-19-ustg-ab-2027-wirklich-bedeutet-5f0b)
-- [Our weather video ran 99.6 seconds. Our own rule says 60–90. So Thanksgiving got no weather video.](https://dev.to/matthew_douglas_2fa684680/our-weather-video-ran-996-seconds-our-own-rule-says-60-90-so-thanksgiving-got-no-weather-video-45gg)
+- [AWS Network Firewall internet firewall mode: rethinking VPC egress](https://dev.to/arslan578/aws-network-firewall-internet-firewall-mode-rethinking-vpc-egress-5adk)
+- [How much does a serverless GPU cost compared with a VM?](https://dev.to/viswaretas_kotra/how-much-does-a-serverless-gpu-cost-compared-with-a-vm-4cpn)
+- [Emailing an EPUB to Kindle Only Works If Two Addresses Match](https://dev.to/tieli_liao_33e14817c86328/emailing-an-epub-to-kindle-only-works-if-two-addresses-match-ik7)
+- [Nightmare Mode on Linux: Simulating Disk Failures to Test Your App with strace, dm-flakey and dm-error](https://dev.to/eme_gug_0821b41b948be6516/nightmare-mode-on-linux-simulating-disk-failures-to-test-your-app-with-strace-dm-flakey-and-3ld4)
 <!-- BLOG-POST-LIST:END -->
 
 
