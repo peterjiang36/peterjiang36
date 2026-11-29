@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [I Broke My AWS CI/CD Pipeline 6 Times. One Failure Was Chrome&#39;s Fault.](https://dev.to/shadow_scribe_a39af3d80a2/i-broke-my-aws-cicd-pipeline-6-times-one-failure-was-chromes-fault-4f6k)
-- [NonoDB in practice #1: expiring invite tokens without Redis or cron](https://dev.to/gendus/nonodb-in-practice-1-expiring-invite-tokens-without-redis-or-cron-4hol)
-- [Rounds and fog: how I made Claude Code lead a brainstorm without drowning me in questions](https://dev.to/pavelvod/rounds-and-fog-how-i-made-claude-code-lead-a-brainstorm-without-drowning-me-in-questions-47hk)
-- [🚀 How to Host a Scalable Web Application on AWS?](https://dev.to/raj_goud_505780164daa76b7/how-to-host-a-scalable-web-application-on-aws-2l42)
+- [Dynatrace API token: troubleshooting scopes and 401 and 403 errors &lpar;OTLP, API v2&rpar;](https://dev.to/spanobserver/dynatrace-api-token-troubleshooting-scopes-and-401-and-403-errors-otlp-api-v2-4lmm)
+- [Why Naive Cohort Survival Queries Hallucinate a 40% Risk Drop &lpar;Plus Landmarking in Python&rpar;](https://dev.to/yotta-fish/why-naive-cohort-survival-queries-hallucinate-a-40-risk-drop-plus-landmarking-in-python-32ao)
+- [What a forward deployed engineer does after the demo](https://dev.to/daniilshakhovskiy/what-a-forward-deployed-engineer-does-after-the-demo-2lp9)
+- [Self-Host Homepage Dashboard with Docker Compose](https://dev.to/gongkang/self-host-homepage-dashboard-with-docker-compose-5glm)
 <!-- BLOG-POST-LIST:END -->
 
 
