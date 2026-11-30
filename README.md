@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Incident note: HTTP 502 Bad Gateway &lpar;nginx, PHP-FPM&rpar;: how to fix](https://dev.to/mikweb2025design/incident-note-http-502-bad-gateway-nginx-php-fpm-how-to-fix-36kg)
-- [Paddle API Integration Guide &lpar;2026&rpar;: Keys, Pagination, and Incremental Sync](https://dev.to/ilshadyx/paddle-api-integration-guide-2026-keys-pagination-and-incremental-sync-5e8)
-- [Databricks UNIQUE and RELY: Validate the Promise Before Optimizing](https://dev.to/snigdh/databricks-unique-and-rely-validate-the-promise-before-optimizing-496h)
-- [What the human runner needs that the agent prompt won&#39;t tell them](https://dev.to/sam_novak_574b07811e18495/what-the-human-runner-needs-that-the-agent-prompt-wont-tell-them-925)
+- [AWS Multicloud Placement Advisor: what it decides, what it asks for and what it takes for granted](https://dev.to/controlcloud/aws-multicloud-placement-advisor-what-it-decides-what-it-asks-for-and-what-it-takes-for-granted-3mpd)
+- [Why WD Drive Manager Requires Endpoint Evidence, Not a Web Search](https://dev.to/facilishz/why-wd-drive-manager-requires-endpoint-evidence-not-a-web-search-38cg)
+- [Your AI Agent Doesn&#39;t Need More Context. It Needs Better Context Management.](https://dev.to/weichen31490/your-ai-agent-doesnt-need-more-context-it-needs-better-context-management-2nh6)
+- [AWS Multicloud Placement Advisor: qué decide, qué pide y qué da por sabido](https://dev.to/controlcloud/aws-multicloud-placement-advisor-que-decide-que-pide-y-que-da-por-sabido-e2e)
 <!-- BLOG-POST-LIST:END -->
 
 
