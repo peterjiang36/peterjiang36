@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Sending SMS One-Time Passwords — Suppression Before Developer Login API Retries](https://dev.to/orlandojohansson7621/sending-sms-one-time-passwords-suppression-before-developer-login-api-retries-3lj7)
-- [The Transaction Isn&#39;t Finished When You Click Swap: Designing Better Crypto Experiences on TRON](https://dev.to/coindesk_news/the-transaction-isnt-finished-when-you-click-swap-designing-better-crypto-experiences-on-tron-3ld7)
-- [Background Job Error Capture Explained &lpar;Cron Worker Evidence for Scheduled Imports&rpar;](https://dev.to/yukikobayashi880/background-job-error-capture-explained-cron-worker-evidence-for-scheduled-imports-2i8h)
-- [LibreDWG is a library inventory problem before an exposure count](https://dev.to/onaeiuspkz/libredwg-is-a-library-inventory-problem-before-an-exposure-count-e18)
+- [Incident note: HTTP 502 Bad Gateway &lpar;nginx, PHP-FPM&rpar;: how to fix](https://dev.to/mikweb2025design/incident-note-http-502-bad-gateway-nginx-php-fpm-how-to-fix-36kg)
+- [Paddle API Integration Guide &lpar;2026&rpar;: Keys, Pagination, and Incremental Sync](https://dev.to/ilshadyx/paddle-api-integration-guide-2026-keys-pagination-and-incremental-sync-5e8)
+- [Databricks UNIQUE and RELY: Validate the Promise Before Optimizing](https://dev.to/snigdh/databricks-unique-and-rely-validate-the-promise-before-optimizing-496h)
+- [What the human runner needs that the agent prompt won&#39;t tell them](https://dev.to/sam_novak_574b07811e18495/what-the-human-runner-needs-that-the-agent-prompt-wont-tell-them-925)
 <!-- BLOG-POST-LIST:END -->
 
 
