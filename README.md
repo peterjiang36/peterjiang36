@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [AWS Multicloud Placement Advisor: what it decides, what it asks for and what it takes for granted](https://dev.to/controlcloud/aws-multicloud-placement-advisor-what-it-decides-what-it-asks-for-and-what-it-takes-for-granted-3mpd)
-- [Why WD Drive Manager Requires Endpoint Evidence, Not a Web Search](https://dev.to/facilishz/why-wd-drive-manager-requires-endpoint-evidence-not-a-web-search-38cg)
-- [Your AI Agent Doesn&#39;t Need More Context. It Needs Better Context Management.](https://dev.to/weichen31490/your-ai-agent-doesnt-need-more-context-it-needs-better-context-management-2nh6)
-- [AWS Multicloud Placement Advisor: qué decide, qué pide y qué da por sabido](https://dev.to/controlcloud/aws-multicloud-placement-advisor-que-decide-que-pide-y-que-da-por-sabido-e2e)
+- [How to Export a Notion Page as a PDF &lpar;Three Clicks on the Web Version&rpar;](https://dev.to/hodadak_official/how-to-export-a-notion-page-as-a-pdf-three-clicks-on-the-web-version-26l2)
+- [How to put your agent framework on a 12-hour benchmark](https://dev.to/argentic/how-to-put-your-agent-framework-on-a-12-hour-benchmark-26do)
+- [Traffic dropped after your website redesign? A 15-minute check to find out why](https://dev.to/ajtechdigital/traffic-dropped-after-your-website-redesign-a-15-minute-check-to-find-out-why-1pmp)
+- [Startup Growth in 2027: The Power of Founder Networking](https://dev.to/sujal_1d6991a8898407db278/startup-growth-in-2027-the-power-of-founder-networking-30c1)
 <!-- BLOG-POST-LIST:END -->
 
 
