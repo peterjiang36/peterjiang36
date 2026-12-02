@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Export a Notion Page as a PDF &lpar;Three Clicks on the Web Version&rpar;](https://dev.to/hodadak_official/how-to-export-a-notion-page-as-a-pdf-three-clicks-on-the-web-version-26l2)
-- [How to put your agent framework on a 12-hour benchmark](https://dev.to/argentic/how-to-put-your-agent-framework-on-a-12-hour-benchmark-26do)
-- [Traffic dropped after your website redesign? A 15-minute check to find out why](https://dev.to/ajtechdigital/traffic-dropped-after-your-website-redesign-a-15-minute-check-to-find-out-why-1pmp)
-- [Startup Growth in 2027: The Power of Founder Networking](https://dev.to/sujal_1d6991a8898407db278/startup-growth-in-2027-the-power-of-founder-networking-30c1)
+- [غيّرت رابط قسم في متجرك. أين يصل عميلك من Google؟](https://dev.to/balarab/gywrt-rbt-qsm-fy-mtjrk-yn-ysl-mylk-mn-google-14ak)
+- [Chasing natbox&#39;s free Box: what seven missed restocks taught me](https://dev.to/mylenecormier/chasing-natboxs-free-box-what-seven-missed-restocks-taught-me-21e4)
+- [How to scrape Douban movie ratings and star distributions with Python and pandas](https://dev.to/norbertso/how-to-scrape-douban-movie-ratings-and-star-distributions-with-python-and-pandas-3f56)
+- [One GET Request, Full AWS Access: How Attackers Steal EC2 Credentials &lpar;and How IMDSv2 Stops Them&rpar;](https://dev.to/anamsken/one-get-request-full-aws-access-how-attackers-steal-ec2-credentials-and-how-imdsv2-stops-them-7fg)
 <!-- BLOG-POST-LIST:END -->
 
 
