@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [غيّرت رابط قسم في متجرك. أين يصل عميلك من Google؟](https://dev.to/balarab/gywrt-rbt-qsm-fy-mtjrk-yn-ysl-mylk-mn-google-14ak)
-- [Chasing natbox&#39;s free Box: what seven missed restocks taught me](https://dev.to/mylenecormier/chasing-natboxs-free-box-what-seven-missed-restocks-taught-me-21e4)
-- [How to scrape Douban movie ratings and star distributions with Python and pandas](https://dev.to/norbertso/how-to-scrape-douban-movie-ratings-and-star-distributions-with-python-and-pandas-3f56)
-- [One GET Request, Full AWS Access: How Attackers Steal EC2 Credentials &lpar;and How IMDSv2 Stops Them&rpar;](https://dev.to/anamsken/one-get-request-full-aws-access-how-attackers-steal-ec2-credentials-and-how-imdsv2-stops-them-7fg)
+- [Dead-Letter Queues and Replay Tools for B2B Event Pipelines](https://dev.to/parallaxis_innovatio/dead-letter-queues-and-replay-tools-for-b2b-event-pipelines-4bf0)
+- [Middleware Chain Execution Order in Go: Request Mutation, Context Poisoning, and the Handler Boundary Contract](https://dev.to/neeraj_singhi_golang/middleware-chain-execution-order-in-go-request-mutation-context-poisoning-and-the-handler-4ibf)
+- [Architecting a 31 kB RTL-First Co-Living &amp; Budgeting PWA on $0/Month: From Problem to Agent-Ready Ops](https://dev.to/csa7mdm/architecting-a-31-kb-rtl-first-co-living-budgeting-pwa-on-0month-from-problem-to-agent-ready-3cap)
+- [How to Choose the Best Mobile App Development Company in Manchester for an App Every Customer Can Use](https://dev.to/anthonygorton/how-to-choose-the-best-mobile-app-development-company-in-manchester-for-an-app-every-customer-can-13o2)
 <!-- BLOG-POST-LIST:END -->
 
 
