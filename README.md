@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Agent-Readiness Report: api.inference.sh — 40/100 &lpar;D&rpar;](https://dev.to/tony_cerundolotony87pis/agent-readiness-report-apiinferencesh-40100-d-33e9)
-- [I built a free uptime monitor that texts me on Telegram when a site goes down — no UptimeRobot, no monthly fee](https://dev.to/virabuilds/i-built-a-free-uptime-monitor-that-texts-me-on-telegram-when-a-site-goes-down-no-uptimerobot-no-12je)
-- [Why Does This Bama Bound Clip&#39;s SPS VUI Advertise 24 fps With time_scale=48, but Set fixed_frame_rate_flag=0?](https://dev.to/lpgit/why-does-this-bama-bound-clips-sps-vui-advertise-24-fps-with-timescale48-but-set-5493)
-- [I Built a Zero-LLM, 85-Check GEO Auditor &lpar;CLI, Chrome MV3 &amp; MCP&rpar;: What Actually Breaks AI Search Crawlers](https://dev.to/l_d_985a85beff7511/i-built-a-zero-llm-85-check-geo-auditor-cli-chrome-mv3-mcp-what-actually-breaks-ai-search-254k)
+- [It felt like love. It was a list.](https://dev.to/thisispage404/it-felt-like-love-it-was-a-list-pd7)
+- [A test that hangs if my layouts ever run in sequence](https://dev.to/konstantinos_blavakis_e28/a-test-that-hangs-if-my-layouts-ever-run-in-sequence-22gh)
+- [Product Catalogue Images — Bulk Progress Contracts for Replaceable Background Removal](https://dev.to/siegfriedfletcher5869/product-catalogue-images-bulk-progress-contracts-for-replaceable-background-removal-3o0e)
+- [AI Sovereignty - Open Models and Open Standards](https://dev.to/georgiakali/ai-sovereignty-open-models-and-open-standards-3nhf)
 <!-- BLOG-POST-LIST:END -->
 
 
