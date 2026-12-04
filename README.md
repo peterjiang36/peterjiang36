@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [It felt like love. It was a list.](https://dev.to/thisispage404/it-felt-like-love-it-was-a-list-pd7)
-- [A test that hangs if my layouts ever run in sequence](https://dev.to/konstantinos_blavakis_e28/a-test-that-hangs-if-my-layouts-ever-run-in-sequence-22gh)
-- [Product Catalogue Images — Bulk Progress Contracts for Replaceable Background Removal](https://dev.to/siegfriedfletcher5869/product-catalogue-images-bulk-progress-contracts-for-replaceable-background-removal-3o0e)
-- [AI Sovereignty - Open Models and Open Standards](https://dev.to/georgiakali/ai-sovereignty-open-models-and-open-standards-3nhf)
+- [Do you still need to build applications ? &lpar;FR&rpar;](https://dev.to/onepoint/do-you-still-need-to-build-applications-fr-532i)
+- [Open-Sourcing Florida Lawn Irrigation Math with NOAA Rainfall, UF/IFAS Rates, and a Free JSON API](https://dev.to/wavespestcontrolfl/open-sourcing-florida-lawn-irrigation-math-with-noaa-rainfall-ufifas-rates-and-a-free-json-api-13pa)
+- [SSH Agent: Load Keys Once, Keep Forwarding Under Control](https://dev.to/__3381495fd2b/ssh-agent-load-keys-once-keep-forwarding-under-control-3m3a)
+- [Self-Host EmDash CMS: Docker Guide for Homelab Servers](https://dev.to/linuxcore/self-host-emdash-cms-docker-guide-for-homelab-servers-2gkm)
 <!-- BLOG-POST-LIST:END -->
 
 
