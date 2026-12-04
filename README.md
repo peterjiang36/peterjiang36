@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Dead-Letter Queues and Replay Tools for B2B Event Pipelines](https://dev.to/parallaxis_innovatio/dead-letter-queues-and-replay-tools-for-b2b-event-pipelines-4bf0)
-- [Middleware Chain Execution Order in Go: Request Mutation, Context Poisoning, and the Handler Boundary Contract](https://dev.to/neeraj_singhi_golang/middleware-chain-execution-order-in-go-request-mutation-context-poisoning-and-the-handler-4ibf)
-- [Architecting a 31 kB RTL-First Co-Living &amp; Budgeting PWA on $0/Month: From Problem to Agent-Ready Ops](https://dev.to/csa7mdm/architecting-a-31-kb-rtl-first-co-living-budgeting-pwa-on-0month-from-problem-to-agent-ready-3cap)
-- [How to Choose the Best Mobile App Development Company in Manchester for an App Every Customer Can Use](https://dev.to/anthonygorton/how-to-choose-the-best-mobile-app-development-company-in-manchester-for-an-app-every-customer-can-13o2)
+- [Agent-Readiness Report: api.inference.sh — 40/100 &lpar;D&rpar;](https://dev.to/tony_cerundolotony87pis/agent-readiness-report-apiinferencesh-40100-d-33e9)
+- [I built a free uptime monitor that texts me on Telegram when a site goes down — no UptimeRobot, no monthly fee](https://dev.to/virabuilds/i-built-a-free-uptime-monitor-that-texts-me-on-telegram-when-a-site-goes-down-no-uptimerobot-no-12je)
+- [Why Does This Bama Bound Clip&#39;s SPS VUI Advertise 24 fps With time_scale=48, but Set fixed_frame_rate_flag=0?](https://dev.to/lpgit/why-does-this-bama-bound-clips-sps-vui-advertise-24-fps-with-timescale48-but-set-5493)
+- [I Built a Zero-LLM, 85-Check GEO Auditor &lpar;CLI, Chrome MV3 &amp; MCP&rpar;: What Actually Breaks AI Search Crawlers](https://dev.to/l_d_985a85beff7511/i-built-a-zero-llm-85-check-geo-auditor-cli-chrome-mv3-mcp-what-actually-breaks-ai-search-254k)
 <!-- BLOG-POST-LIST:END -->
 
 
