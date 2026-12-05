@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Do you still need to build applications ? &lpar;FR&rpar;](https://dev.to/onepoint/do-you-still-need-to-build-applications-fr-532i)
-- [Open-Sourcing Florida Lawn Irrigation Math with NOAA Rainfall, UF/IFAS Rates, and a Free JSON API](https://dev.to/wavespestcontrolfl/open-sourcing-florida-lawn-irrigation-math-with-noaa-rainfall-ufifas-rates-and-a-free-json-api-13pa)
-- [SSH Agent: Load Keys Once, Keep Forwarding Under Control](https://dev.to/__3381495fd2b/ssh-agent-load-keys-once-keep-forwarding-under-control-3m3a)
-- [Self-Host EmDash CMS: Docker Guide for Homelab Servers](https://dev.to/linuxcore/self-host-emdash-cms-docker-guide-for-homelab-servers-2gkm)
+- [Traefik 3.7.20: your provider credentials leaked into logs and anonymous usage statistics](https://dev.to/julesrobineau/traefik-3720-your-provider-credentials-leaked-into-logs-and-anonymous-usage-statistics-1966)
+- [Sphere encoders enable one-step text-to-image generation without distillation](https://dev.to/paragonaimag/sphere-encoders-enable-one-step-text-to-image-generation-without-distillation-2cm5)
+- [Why Naive Unit-Price Math Misprices Protein Per Gram &lpar;Building a 65-Line TypeScript Nutrition Comparator&rpar;](https://dev.to/omnitoolsnet/why-naive-unit-price-math-misprices-protein-per-gram-building-a-65-line-typescript-nutrition-3fhb)
+- [Building PostedIn: the workflow behind a LinkedIn content service](https://dev.to/mo3taseem_dda1eb1f144c176/building-postedin-the-workflow-behind-a-linkedin-content-service-7i1)
 <!-- BLOG-POST-LIST:END -->
 
 
