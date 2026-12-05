@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Traefik 3.7.20: your provider credentials leaked into logs and anonymous usage statistics](https://dev.to/julesrobineau/traefik-3720-your-provider-credentials-leaked-into-logs-and-anonymous-usage-statistics-1966)
-- [Sphere encoders enable one-step text-to-image generation without distillation](https://dev.to/paragonaimag/sphere-encoders-enable-one-step-text-to-image-generation-without-distillation-2cm5)
-- [Why Naive Unit-Price Math Misprices Protein Per Gram &lpar;Building a 65-Line TypeScript Nutrition Comparator&rpar;](https://dev.to/omnitoolsnet/why-naive-unit-price-math-misprices-protein-per-gram-building-a-65-line-typescript-nutrition-3fhb)
-- [Building PostedIn: the workflow behind a LinkedIn content service](https://dev.to/mo3taseem_dda1eb1f144c176/building-postedin-the-workflow-behind-a-linkedin-content-service-7i1)
+- [Prometheus Scrape Targets over IPv6: Exporters on a Free /48](https://dev.to/ipye_com/prometheus-scrape-targets-over-ipv6-exporters-on-a-free-48-38jc)
+- [AI‑Driven Breach of Canada’s Treasury Board: Detection &amp; Defense Guide](https://dev.to/leojulieta/ai-driven-breach-of-canadas-treasury-board-detection-defense-guide-4p99)
+- [Why Pure Regex Secret Scanners Break Real Debug Logs — and How Entropy + Context Whitelisting Fixes Local AI Prompt Sanitization](https://dev.to/kintolabs/why-pure-regex-secret-scanners-break-real-debug-logs-and-how-entropy-context-whitelisting-fixes-16ph)
+- [Logging provider failures to a rotating file: enough detail to debug, nothing about the user](https://dev.to/mobeenahmedgondal/logging-provider-failures-to-a-rotating-file-enough-detail-to-debug-nothing-about-the-user-4jjn)
 <!-- BLOG-POST-LIST:END -->
 
 
