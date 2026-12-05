@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Prometheus Scrape Targets over IPv6: Exporters on a Free /48](https://dev.to/ipye_com/prometheus-scrape-targets-over-ipv6-exporters-on-a-free-48-38jc)
-- [AI‑Driven Breach of Canada’s Treasury Board: Detection &amp; Defense Guide](https://dev.to/leojulieta/ai-driven-breach-of-canadas-treasury-board-detection-defense-guide-4p99)
-- [Why Pure Regex Secret Scanners Break Real Debug Logs — and How Entropy + Context Whitelisting Fixes Local AI Prompt Sanitization](https://dev.to/kintolabs/why-pure-regex-secret-scanners-break-real-debug-logs-and-how-entropy-context-whitelisting-fixes-16ph)
-- [Logging provider failures to a rotating file: enough detail to debug, nothing about the user](https://dev.to/mobeenahmedgondal/logging-provider-failures-to-a-rotating-file-enough-detail-to-debug-nothing-about-the-user-4jjn)
+- [Is P-256 broken? Separating the December NSA advisory from the rumors](https://dev.to/dr_delta234/is-p-256-broken-separating-the-december-nsa-advisory-from-the-rumors-267m)
+- [How to Query Hyperliquid Data from Claude and ChatGPT](https://dev.to/hyperdash/how-to-query-hyperliquid-data-from-claude-and-chatgpt-2j8b)
+- [Pi4J Drivers V1.2.0: ePaper, DAC/ADC, Motors, and LoRa](https://dev.to/fdelporte/pi4j-drivers-v120-epaper-dacadc-motors-and-lora-2i5g)
+- [How I made double booking impossible in a Next.js + Postgres booking app](https://dev.to/germanfischer/how-i-made-double-booking-impossible-in-a-nextjs-postgres-booking-app-10o1)
 <!-- BLOG-POST-LIST:END -->
 
 
