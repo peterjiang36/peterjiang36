@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [docling-serve API key: two ways to lock down a self-hosted Docling server](https://dev.to/greatsage_sh/docling-serve-api-key-two-ways-to-lock-down-a-self-hosted-docling-server-3mo3)
-- [IT-Fachkräftemangel in Deutschland: Warum Qualifikation wichtiger wird als je zuvor](https://dev.to/theforeman024/it-fachkraftemangel-in-deutschland-warum-qualifikation-wichtiger-wird-als-je-zuvor-1eed)
-- [How to Trim Audio for a Harp Lesson — Free, in Your Browser](https://dev.to/zjch022/how-to-trim-audio-for-a-harp-lesson-free-in-your-browser-38ki)
-- [The key the service never sees, and what it costs the day you lose it](https://dev.to/philipad/the-key-the-service-never-sees-and-what-it-costs-the-day-you-lose-it-4ck4)
+- [Origin Journal - A Private Pregnancy &amp; Birth Journal &lpar;How I Built It With React, Firebase &amp; Cloudflare Pages&rpar;](https://dev.to/yungstarry/origin-journal-a-private-pregnancy-birth-journal-how-i-built-it-with-react-firebase--3k6)
+- [Static vs. Dynamic QR Codes: Why Permanent Local QR Codes Never Expire](https://dev.to/adityamulawarman/static-vs-dynamic-qr-codes-why-permanent-local-qr-codes-never-expire-9mf)
+- [Why We Killed Our 0–100 GEO Score for a 4-Gate Serial Funnel &lpar;168-Run + 23,981-Answer Benchmark&rpar;](https://dev.to/puckmastercaseui/why-we-killed-our-0-100-geo-score-for-a-4-gate-serial-funnel-168-run-23981-answer-benchmark-3m7h)
+- [user_id Is in Your Tool Schema, So the Model Picks Whose Order Gets Refunded](https://dev.to/gabrielanhaia/userid-is-in-your-tool-schema-so-the-model-picks-whose-order-gets-refunded-57ai)
 <!-- BLOG-POST-LIST:END -->
 
 
