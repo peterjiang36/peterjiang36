@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Is P-256 broken? Separating the December NSA advisory from the rumors](https://dev.to/dr_delta234/is-p-256-broken-separating-the-december-nsa-advisory-from-the-rumors-267m)
-- [How to Query Hyperliquid Data from Claude and ChatGPT](https://dev.to/hyperdash/how-to-query-hyperliquid-data-from-claude-and-chatgpt-2j8b)
-- [Pi4J Drivers V1.2.0: ePaper, DAC/ADC, Motors, and LoRa](https://dev.to/fdelporte/pi4j-drivers-v120-epaper-dacadc-motors-and-lora-2i5g)
-- [How I made double booking impossible in a Next.js + Postgres booking app](https://dev.to/germanfischer/how-i-made-double-booking-impossible-in-a-nextjs-postgres-booking-app-10o1)
+- [docling-serve API key: two ways to lock down a self-hosted Docling server](https://dev.to/greatsage_sh/docling-serve-api-key-two-ways-to-lock-down-a-self-hosted-docling-server-3mo3)
+- [IT-Fachkräftemangel in Deutschland: Warum Qualifikation wichtiger wird als je zuvor](https://dev.to/theforeman024/it-fachkraftemangel-in-deutschland-warum-qualifikation-wichtiger-wird-als-je-zuvor-1eed)
+- [How to Trim Audio for a Harp Lesson — Free, in Your Browser](https://dev.to/zjch022/how-to-trim-audio-for-a-harp-lesson-free-in-your-browser-38ki)
+- [The key the service never sees, and what it costs the day you lose it](https://dev.to/philipad/the-key-the-service-never-sees-and-what-it-costs-the-day-you-lose-it-4ck4)
 <!-- BLOG-POST-LIST:END -->
 
 
