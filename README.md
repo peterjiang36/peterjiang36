@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Origin Journal - A Private Pregnancy &amp; Birth Journal &lpar;How I Built It With React, Firebase &amp; Cloudflare Pages&rpar;](https://dev.to/yungstarry/origin-journal-a-private-pregnancy-birth-journal-how-i-built-it-with-react-firebase--3k6)
-- [Static vs. Dynamic QR Codes: Why Permanent Local QR Codes Never Expire](https://dev.to/adityamulawarman/static-vs-dynamic-qr-codes-why-permanent-local-qr-codes-never-expire-9mf)
-- [Why We Killed Our 0–100 GEO Score for a 4-Gate Serial Funnel &lpar;168-Run + 23,981-Answer Benchmark&rpar;](https://dev.to/puckmastercaseui/why-we-killed-our-0-100-geo-score-for-a-4-gate-serial-funnel-168-run-23981-answer-benchmark-3m7h)
-- [user_id Is in Your Tool Schema, So the Model Picks Whose Order Gets Refunded](https://dev.to/gabrielanhaia/userid-is-in-your-tool-schema-so-the-model-picks-whose-order-gets-refunded-57ai)
+- [Your AI Agent Gave an Answer. Can It Show Its Work?](https://dev.to/hjangid/your-ai-agent-gave-an-answer-can-it-show-its-work-1jfa)
+- [A Saved CPU Sample Cannot Tell You Today’s Quota](https://dev.to/ilya_mozerov_867dbdd91feb/a-saved-cpu-sample-cannot-tell-you-todays-quota-1ha4)
+- [How to run 6 coding agents at once without losing track](https://dev.to/mashchenkods/how-to-run-6-coding-agents-at-once-without-losing-track-2p82)
+- [Cybersecurity &amp; FinTech GEO Checklist: Fixing Over-Aggressive Bot](https://dev.to/geopulse_research/cybersecurity-fintech-geo-checklist-fixing-over-aggressive-bot-343g)
 <!-- BLOG-POST-LIST:END -->
 
 
