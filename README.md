@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Why a 1 MB PDF limit means about 100 KB a page](https://dev.to/theomnikit/why-a-1-mb-pdf-limit-means-about-100-kb-a-page-1k3n)
-- [Keeping a face and a black rose in the same 320 180 game card](https://dev.to/sequence_team_35ae4eeb733/keeping-a-face-and-a-black-rose-in-the-same-320-x-180-game-card-1ip7)
-- [# Beyond Code Generation: Building a Structured AI Engineering CLI with Rust and Python](https://dev.to/bibek200619/-beyond-code-generation-building-a-structured-ai-engineering-cli-with-rust-and-python-cal)
-- [How to Scrape Avito Products with Python](https://dev.to/john_philip_4c8bf2948a8a4/how-to-scrape-avito-products-with-python-5ake)
+- [From Science Fiction to Engineering: Building My Own JARVIS](https://dev.to/esf1nge/from-science-fiction-to-engineering-building-my-own-jarvis-262h)
+- [How I Turn Repeat Work Into Reusable Skills for Claude Code](https://dev.to/bishal_paul_ai/how-i-turn-repeat-work-into-reusable-skills-for-claude-code-1on5)
+- [How I Built a Free AI Prompt Builder with 120 Templates and Zero Budget](https://dev.to/rifatdreams09/how-i-built-a-free-ai-prompt-builder-with-120-templates-and-zero-budget-4oj1)
+- [Stop Making LLMs Write UI: Turning Raw JSON into Interactive Views with `schemacast`](https://dev.to/wzohny/stop-making-llms-write-ui-turning-raw-json-into-interactive-views-with-schemacast-1pbh)
 <!-- BLOG-POST-LIST:END -->
 
 
