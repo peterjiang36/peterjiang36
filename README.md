@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Your AI Agent Gave an Answer. Can It Show Its Work?](https://dev.to/hjangid/your-ai-agent-gave-an-answer-can-it-show-its-work-1jfa)
-- [A Saved CPU Sample Cannot Tell You Today’s Quota](https://dev.to/ilya_mozerov_867dbdd91feb/a-saved-cpu-sample-cannot-tell-you-todays-quota-1ha4)
-- [How to run 6 coding agents at once without losing track](https://dev.to/mashchenkods/how-to-run-6-coding-agents-at-once-without-losing-track-2p82)
-- [Cybersecurity &amp; FinTech GEO Checklist: Fixing Over-Aggressive Bot](https://dev.to/geopulse_research/cybersecurity-fintech-geo-checklist-fixing-over-aggressive-bot-343g)
+- [Why a 1 MB PDF limit means about 100 KB a page](https://dev.to/theomnikit/why-a-1-mb-pdf-limit-means-about-100-kb-a-page-1k3n)
+- [Keeping a face and a black rose in the same 320 180 game card](https://dev.to/sequence_team_35ae4eeb733/keeping-a-face-and-a-black-rose-in-the-same-320-x-180-game-card-1ip7)
+- [# Beyond Code Generation: Building a Structured AI Engineering CLI with Rust and Python](https://dev.to/bibek200619/-beyond-code-generation-building-a-structured-ai-engineering-cli-with-rust-and-python-cal)
+- [How to Scrape Avito Products with Python](https://dev.to/john_philip_4c8bf2948a8a4/how-to-scrape-avito-products-with-python-5ake)
 <!-- BLOG-POST-LIST:END -->
 
 
