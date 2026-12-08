@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [From Science Fiction to Engineering: Building My Own JARVIS](https://dev.to/esf1nge/from-science-fiction-to-engineering-building-my-own-jarvis-262h)
-- [How I Turn Repeat Work Into Reusable Skills for Claude Code](https://dev.to/bishal_paul_ai/how-i-turn-repeat-work-into-reusable-skills-for-claude-code-1on5)
-- [How I Built a Free AI Prompt Builder with 120 Templates and Zero Budget](https://dev.to/rifatdreams09/how-i-built-a-free-ai-prompt-builder-with-120-templates-and-zero-budget-4oj1)
-- [Stop Making LLMs Write UI: Turning Raw JSON into Interactive Views with `schemacast`](https://dev.to/wzohny/stop-making-llms-write-ui-turning-raw-json-into-interactive-views-with-schemacast-1pbh)
+- [Fight fire with fire](https://dev.to/dnguyen029/fight-fire-with-fire-2bna)
+- [How to Build a Scalable RAG Pipeline for Enterprise AI Applications](https://dev.to/amirnasim/how-to-build-a-scalable-rag-pipeline-for-enterprise-ai-applications-29d4)
+- [FlapJax Q115 audit: treasury FLAPJAX outflows of 11-24 COT, grouped by first BNB funder](https://dev.to/_649b0b8c207381473c23/flapjax-q115-audit-treasury-flapjax-outflows-of-11-24-cot-grouped-by-first-bnb-funder-4gol)
+- [Was ist ein API-Kontextgraph? &lpar;Und wie du einen aus deiner OpenAPI-Spezifikation erstellst&rpar;](https://dev.to/emree_demir/was-ist-ein-api-kontextgraph-und-wie-du-einen-aus-deiner-openapi-spezifikation-erstellst-f1m)
 <!-- BLOG-POST-LIST:END -->
 
 
