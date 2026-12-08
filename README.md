@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Fight fire with fire](https://dev.to/dnguyen029/fight-fire-with-fire-2bna)
-- [How to Build a Scalable RAG Pipeline for Enterprise AI Applications](https://dev.to/amirnasim/how-to-build-a-scalable-rag-pipeline-for-enterprise-ai-applications-29d4)
-- [FlapJax Q115 audit: treasury FLAPJAX outflows of 11-24 COT, grouped by first BNB funder](https://dev.to/_649b0b8c207381473c23/flapjax-q115-audit-treasury-flapjax-outflows-of-11-24-cot-grouped-by-first-bnb-funder-4gol)
-- [Was ist ein API-Kontextgraph? &lpar;Und wie du einen aus deiner OpenAPI-Spezifikation erstellst&rpar;](https://dev.to/emree_demir/was-ist-ein-api-kontextgraph-und-wie-du-einen-aus-deiner-openapi-spezifikation-erstellst-f1m)
+- [A Guide to 3 Lifecycles for Third Party Verification TXT Records in Marketplaces](https://dev.to/valdemarblack3817/a-guide-to-3-lifecycles-for-third-party-verification-txt-records-in-marketplaces-54md)
+- [Lysis now learns from twice as many repos and is tested on 104,980 issues](https://dev.to/harsh0641/lysis-now-learns-from-twice-as-many-repos-and-is-tested-on-104980-issues-2e41)
+- [Read Unix timestamps and cron expressions without leaving VS Code](https://dev.to/woodbetweenstudio/read-unix-timestamps-and-cron-expressions-without-leaving-vs-code-4lcm)
+- [Bash set -e is ignored inside a function you call from if or ||](https://dev.to/lena-money/bash-set-e-is-ignored-inside-a-function-you-call-from-if-or--32pj)
 <!-- BLOG-POST-LIST:END -->
 
 
