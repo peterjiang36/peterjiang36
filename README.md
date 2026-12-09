@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Your blurry photos never have to leave your browser — I built a local AI sharpener to prove it](https://dev.to/dayu2333jinyul/your-blurry-photos-never-have-to-leave-your-browser-i-built-a-local-ai-sharpener-to-prove-it-315n)
-- [School Keys: How to Test 2-Provider Default Routing Against Vendor Concentration Risk](https://dev.to/pernilsson3147/school-keys-how-to-test-2-provider-default-routing-against-vendor-concentration-risk-4894)
-- [B2B invoice calls: credit notes, payment state and the right AP owner](https://dev.to/umashree_ha/b2b-invoice-calls-credit-notes-payment-state-and-the-right-ap-owner-2e4a)
-- [SMS OTP-Based 2FA API Integration: Keeping Signup Evidence Stable Across Provider Changes](https://dev.to/florianblake3536/sms-otp-based-2fa-api-integration-keeping-signup-evidence-stable-across-provider-changes-9bn)
+- [CISA KEV Deadline for CVE-2026-131530: An Evidence-Led Response](https://dev.to/facilishz/cisa-kev-deadline-for-cve-2026-131530-an-evidence-led-response-2k1d)
+- [How an AI agent finds public tenders in 2 minutes &lpar;with an MCP server&rpar;](https://dev.to/empleoats/how-an-ai-agent-finds-public-tenders-in-2-minutes-with-an-mcp-server-4291)
+- [Kubernetes CI: Lease Email Fixtures by Job](https://dev.to/jasonmills94/kubernetes-ci-lease-email-fixtures-by-job-244j)
+- [I built a local data quality framework where failures are kept, not hidden](https://dev.to/chouaibmouidispy/i-built-a-local-data-quality-framework-where-failures-are-kept-not-hidden-30f7)
 <!-- BLOG-POST-LIST:END -->
 
 
