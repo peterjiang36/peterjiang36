@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [A Guide to 3 Lifecycles for Third Party Verification TXT Records in Marketplaces](https://dev.to/valdemarblack3817/a-guide-to-3-lifecycles-for-third-party-verification-txt-records-in-marketplaces-54md)
-- [Lysis now learns from twice as many repos and is tested on 104,980 issues](https://dev.to/harsh0641/lysis-now-learns-from-twice-as-many-repos-and-is-tested-on-104980-issues-2e41)
-- [Read Unix timestamps and cron expressions without leaving VS Code](https://dev.to/woodbetweenstudio/read-unix-timestamps-and-cron-expressions-without-leaving-vs-code-4lcm)
-- [Bash set -e is ignored inside a function you call from if or ||](https://dev.to/lena-money/bash-set-e-is-ignored-inside-a-function-you-call-from-if-or--32pj)
+- [Your blurry photos never have to leave your browser — I built a local AI sharpener to prove it](https://dev.to/dayu2333jinyul/your-blurry-photos-never-have-to-leave-your-browser-i-built-a-local-ai-sharpener-to-prove-it-315n)
+- [School Keys: How to Test 2-Provider Default Routing Against Vendor Concentration Risk](https://dev.to/pernilsson3147/school-keys-how-to-test-2-provider-default-routing-against-vendor-concentration-risk-4894)
+- [B2B invoice calls: credit notes, payment state and the right AP owner](https://dev.to/umashree_ha/b2b-invoice-calls-credit-notes-payment-state-and-the-right-ap-owner-2e4a)
+- [SMS OTP-Based 2FA API Integration: Keeping Signup Evidence Stable Across Provider Changes](https://dev.to/florianblake3536/sms-otp-based-2fa-api-integration-keeping-signup-evidence-stable-across-provider-changes-9bn)
 <!-- BLOG-POST-LIST:END -->
 
 
