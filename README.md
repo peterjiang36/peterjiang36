@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [CISA KEV Deadline for CVE-2026-131530: An Evidence-Led Response](https://dev.to/facilishz/cisa-kev-deadline-for-cve-2026-131530-an-evidence-led-response-2k1d)
-- [How an AI agent finds public tenders in 2 minutes &lpar;with an MCP server&rpar;](https://dev.to/empleoats/how-an-ai-agent-finds-public-tenders-in-2-minutes-with-an-mcp-server-4291)
-- [Kubernetes CI: Lease Email Fixtures by Job](https://dev.to/jasonmills94/kubernetes-ci-lease-email-fixtures-by-job-244j)
-- [I built a local data quality framework where failures are kept, not hidden](https://dev.to/chouaibmouidispy/i-built-a-local-data-quality-framework-where-failures-are-kept-not-hidden-30f7)
+- [Host a Static Site on Your Own Server With No Container at All](https://dev.to/thegdsks/host-a-static-site-on-your-own-server-with-no-container-at-all-26ei)
+- [GitLab 19.6 stops dismissed malware from slipping through merge request policies](https://dev.to/leobaniak/gitlab-196-stops-dismissed-malware-from-slipping-through-merge-request-policies-1chi)
+- [Sealing secrets with a split master key: Shamir&#39;s secret sharing in practice](https://dev.to/hivault/sealing-secrets-with-a-split-master-key-shamirs-secret-sharing-in-practice-5359)
+- [Issue #149: Vercel AI Gateway adds Gemini image model; patch ASP.NET RCE](https://dev.to/devsignal/issue-149-vercel-ai-gateway-adds-gemini-image-model-patch-aspnet-rce-3j4n)
 <!-- BLOG-POST-LIST:END -->
 
 
