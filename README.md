@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Azure Repos PR Build Validation: Configure the Target Branch Policy](https://dev.to/learningpathx/azure-repos-pr-build-validation-configure-the-target-branch-policy-1ppc)
-- [Auto-Update Cooldown: Protect The Shire | Shiv Parmar](https://dev.to/shiv_parmar/auto-update-cooldown-protect-the-shire-shiv-parmar-130e)
-- [How I built a Percy Jackson godly parent quiz: weighted scoring across 18 cabins, no backend](https://dev.to/zhiwei_224e5e15600342dc0b/how-i-built-a-percy-jackson-godly-parent-quiz-weighted-scoring-across-18-cabins-no-backend-2m69)
-- [When your doctor doesn&#39;t believe you, hear a patient say it in their own voice](https://dev.to/stephensook/when-your-doctor-doesnt-believe-you-hear-a-patient-say-it-in-their-own-voice-o05)
+- [A ratio can look plausible and still be the wrong pair of counters](https://dev.to/ilya_mozerov_867dbdd91feb/a-ratio-can-look-plausible-and-still-be-the-wrong-pair-of-counters-1l0f)
+- [Authenticate S3 uploads with Better Auth, Clerk, or Auth.js](https://dev.to/dimahkz/authenticate-s3-uploads-with-better-auth-clerk-or-authjs-436j)
+- [Building appointment reminders that don&#39;t double-send](https://dev.to/gestioncitas/building-appointment-reminders-that-dont-double-send-2m9c)
+- [GPT-6.2 Astra Shows How Benchmark Gains Can Lose the User](https://dev.to/spaisee/gpt-62-astra-shows-how-benchmark-gains-can-lose-the-user-2cma)
 <!-- BLOG-POST-LIST:END -->
 
 
