@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Host a Static Site on Your Own Server With No Container at All](https://dev.to/thegdsks/host-a-static-site-on-your-own-server-with-no-container-at-all-26ei)
-- [GitLab 19.6 stops dismissed malware from slipping through merge request policies](https://dev.to/leobaniak/gitlab-196-stops-dismissed-malware-from-slipping-through-merge-request-policies-1chi)
-- [Sealing secrets with a split master key: Shamir&#39;s secret sharing in practice](https://dev.to/hivault/sealing-secrets-with-a-split-master-key-shamirs-secret-sharing-in-practice-5359)
-- [Issue #149: Vercel AI Gateway adds Gemini image model; patch ASP.NET RCE](https://dev.to/devsignal/issue-149-vercel-ai-gateway-adds-gemini-image-model-patch-aspnet-rce-3j4n)
+- [Azure Repos PR Build Validation: Configure the Target Branch Policy](https://dev.to/learningpathx/azure-repos-pr-build-validation-configure-the-target-branch-policy-1ppc)
+- [Auto-Update Cooldown: Protect The Shire | Shiv Parmar](https://dev.to/shiv_parmar/auto-update-cooldown-protect-the-shire-shiv-parmar-130e)
+- [How I built a Percy Jackson godly parent quiz: weighted scoring across 18 cabins, no backend](https://dev.to/zhiwei_224e5e15600342dc0b/how-i-built-a-percy-jackson-godly-parent-quiz-weighted-scoring-across-18-cabins-no-backend-2m69)
+- [When your doctor doesn&#39;t believe you, hear a patient say it in their own voice](https://dev.to/stephensook/when-your-doctor-doesnt-believe-you-hear-a-patient-say-it-in-their-own-voice-o05)
 <!-- BLOG-POST-LIST:END -->
 
 
