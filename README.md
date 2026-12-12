@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [A ratio can look plausible and still be the wrong pair of counters](https://dev.to/ilya_mozerov_867dbdd91feb/a-ratio-can-look-plausible-and-still-be-the-wrong-pair-of-counters-1l0f)
-- [Authenticate S3 uploads with Better Auth, Clerk, or Auth.js](https://dev.to/dimahkz/authenticate-s3-uploads-with-better-auth-clerk-or-authjs-436j)
-- [Building appointment reminders that don&#39;t double-send](https://dev.to/gestioncitas/building-appointment-reminders-that-dont-double-send-2m9c)
-- [GPT-6.2 Astra Shows How Benchmark Gains Can Lose the User](https://dev.to/spaisee/gpt-62-astra-shows-how-benchmark-gains-can-lose-the-user-2cma)
+- [I build a new mobile OS](https://dev.to/joysriramsarkar/i-build-a-new-mobile-os-hpn)
+- [Six weeks of perpetuals, then five spot markets in three hours: how PREDICT opened](https://dev.to/quick_radar/six-weeks-of-perpetuals-then-five-spot-markets-in-three-hours-how-predict-opened-189c)
+- [Design Is Deciding What You Can Give Up](https://dev.to/bootjp/design-is-deciding-what-you-can-give-up-2ed7)
+- [The Ethics of Voice Cloning: What Developers Should Know](https://dev.to/voice_developer/the-ethics-of-voice-cloning-what-developers-should-know-884)
 <!-- BLOG-POST-LIST:END -->
 
 
