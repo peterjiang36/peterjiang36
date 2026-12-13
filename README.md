@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [SMS Event Notification Alerts: Receipt Evidence From Delivery Status Polling](https://dev.to/arthurfinley2291/sms-event-notification-alerts-receipt-evidence-from-delivery-status-polling-1jie)
-- [Phone Login Recovery: When to Revoke One Session or Every Device](https://dev.to/silasfletcher5857/phone-login-recovery-when-to-revoke-one-session-or-every-device-2k14)
-- [Deep dive into Kernel Fundamentals](https://dev.to/harutokato/deep-dive-into-kernel-fundamentals-e0)
-- [No Hardware Protocol Required — Control Real Devices With Three HTTP Steps](https://dev.to/kevin-thingboot/no-hardware-protocol-required-control-real-devices-with-three-http-steps-h2n)
+- [Cilo, a shadcn registry your coding agent can search and add from](https://dev.to/jahaganiev/cilo-a-shadcn-registry-your-coding-agent-can-search-and-add-from-4b3m)
+- [&#39;Der Wächter, der fast zu oft bellte &lpar;Penny-Days #8&rpar;&#39; #openclaw, #ai, #automation,homelab series: Penny-Days](https://dev.to/zpstar2504/der-wachter-der-fast-zu-oft-bellte-penny-days-8-openclaw-ai-automationhomelab-series-4614)
+- [Rendering Corporate Finance NPV Tables, Chem &amp; Stats Formulas Into Real Handwriting PDFs &lpar;+ AI OCR&rpar;](https://dev.to/stuntscript_0548956d1e6e1/rendering-corporate-finance-npv-tables-chem-stats-formulas-into-real-handwriting-pdfs-ai-ocr-594e)
+- [Payment Webhook Retries: Delayed Queue Budgets for Nightly Support Reconciliation](https://dev.to/ethanbrooks111/payment-webhook-retries-delayed-queue-budgets-for-nightly-support-reconciliation-38cb)
 <!-- BLOG-POST-LIST:END -->
 
 
