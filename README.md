@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [I build a new mobile OS](https://dev.to/joysriramsarkar/i-build-a-new-mobile-os-hpn)
-- [Six weeks of perpetuals, then five spot markets in three hours: how PREDICT opened](https://dev.to/quick_radar/six-weeks-of-perpetuals-then-five-spot-markets-in-three-hours-how-predict-opened-189c)
-- [Design Is Deciding What You Can Give Up](https://dev.to/bootjp/design-is-deciding-what-you-can-give-up-2ed7)
-- [The Ethics of Voice Cloning: What Developers Should Know](https://dev.to/voice_developer/the-ethics-of-voice-cloning-what-developers-should-know-884)
+- [SMS Event Notification Alerts: Receipt Evidence From Delivery Status Polling](https://dev.to/arthurfinley2291/sms-event-notification-alerts-receipt-evidence-from-delivery-status-polling-1jie)
+- [Phone Login Recovery: When to Revoke One Session or Every Device](https://dev.to/silasfletcher5857/phone-login-recovery-when-to-revoke-one-session-or-every-device-2k14)
+- [Deep dive into Kernel Fundamentals](https://dev.to/harutokato/deep-dive-into-kernel-fundamentals-e0)
+- [No Hardware Protocol Required — Control Real Devices With Three HTTP Steps](https://dev.to/kevin-thingboot/no-hardware-protocol-required-control-real-devices-with-three-http-steps-h2n)
 <!-- BLOG-POST-LIST:END -->
 
 
