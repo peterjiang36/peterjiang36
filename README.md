@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Cilo, a shadcn registry your coding agent can search and add from](https://dev.to/jahaganiev/cilo-a-shadcn-registry-your-coding-agent-can-search-and-add-from-4b3m)
-- [&#39;Der Wächter, der fast zu oft bellte &lpar;Penny-Days #8&rpar;&#39; #openclaw, #ai, #automation,homelab series: Penny-Days](https://dev.to/zpstar2504/der-wachter-der-fast-zu-oft-bellte-penny-days-8-openclaw-ai-automationhomelab-series-4614)
-- [Rendering Corporate Finance NPV Tables, Chem &amp; Stats Formulas Into Real Handwriting PDFs &lpar;+ AI OCR&rpar;](https://dev.to/stuntscript_0548956d1e6e1/rendering-corporate-finance-npv-tables-chem-stats-formulas-into-real-handwriting-pdfs-ai-ocr-594e)
-- [Payment Webhook Retries: Delayed Queue Budgets for Nightly Support Reconciliation](https://dev.to/ethanbrooks111/payment-webhook-retries-delayed-queue-budgets-for-nightly-support-reconciliation-38cb)
+- [Replace Docker Desktop on your Mac with Colima Desk in 5 easy steps!](https://dev.to/startupcafe/replace-docker-desktop-on-your-mac-with-colima-desk-in-5-easy-steps-512i)
+- [How do you vet an OpenAI compatible API provider? Run one pytest contract suite against every candidate](https://dev.to/amankumar_apiclaw/how-do-you-vet-an-openai-compatible-api-provider-run-one-pytest-contract-suite-against-every-4pme)
+- [Converting PDF Pages to PNG or JPG with PyMuPDF: DPI, Rotation and the Details That Matter](https://dev.to/huntpdf/converting-pdf-pages-to-png-or-jpg-with-pymupdf-dpi-rotation-and-the-details-that-matter-42dl)
+- [Claude Code Says You&#39;ve Hit Your Limit. What Exactly Did You Use Up?](https://dev.to/xiaodong_zhang_bd8dc835b3/claude-code-says-youve-hit-your-limit-what-exactly-did-you-use-up-3jh2)
 <!-- BLOG-POST-LIST:END -->
 
 
