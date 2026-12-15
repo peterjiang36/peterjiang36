@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Replace Docker Desktop on your Mac with Colima Desk in 5 easy steps!](https://dev.to/startupcafe/replace-docker-desktop-on-your-mac-with-colima-desk-in-5-easy-steps-512i)
-- [How do you vet an OpenAI compatible API provider? Run one pytest contract suite against every candidate](https://dev.to/amankumar_apiclaw/how-do-you-vet-an-openai-compatible-api-provider-run-one-pytest-contract-suite-against-every-4pme)
-- [Converting PDF Pages to PNG or JPG with PyMuPDF: DPI, Rotation and the Details That Matter](https://dev.to/huntpdf/converting-pdf-pages-to-png-or-jpg-with-pymupdf-dpi-rotation-and-the-details-that-matter-42dl)
-- [Claude Code Says You&#39;ve Hit Your Limit. What Exactly Did You Use Up?](https://dev.to/xiaodong_zhang_bd8dc835b3/claude-code-says-youve-hit-your-limit-what-exactly-did-you-use-up-3jh2)
+- [I scanned 4065 AI-built pages: the blocking issues repeat](https://dev.to/waveletbobo/i-scanned-4065-ai-built-pages-the-blocking-issues-repeat-4n62)
+- [Android 17 background audio stops without a service](https://dev.to/israr-kundi/android-17-background-audio-stops-without-a-service-106b)
+- [Completed Batch Inference Results 2026: Imports Beat Direct Reads for Customer Catalogs](https://dev.to/ethanbrooks1486/completed-batch-inference-results-2026-imports-beat-direct-reads-for-customer-catalogs-58j)
+- [NemesIIS &lpar;CVE-2026-142748&rpar; and the IIS bypass CVE-2026-105519: patch, reboot, hunt](https://dev.to/rokkhe/nemesiis-cve-2026-142748-and-the-iis-bypass-cve-2026-105519-patch-reboot-hunt-448o)
 <!-- BLOG-POST-LIST:END -->
 
 
