@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [I scanned 4065 AI-built pages: the blocking issues repeat](https://dev.to/waveletbobo/i-scanned-4065-ai-built-pages-the-blocking-issues-repeat-4n62)
-- [Android 17 background audio stops without a service](https://dev.to/israr-kundi/android-17-background-audio-stops-without-a-service-106b)
-- [Completed Batch Inference Results 2026: Imports Beat Direct Reads for Customer Catalogs](https://dev.to/ethanbrooks1486/completed-batch-inference-results-2026-imports-beat-direct-reads-for-customer-catalogs-58j)
-- [NemesIIS &lpar;CVE-2026-142748&rpar; and the IIS bypass CVE-2026-105519: patch, reboot, hunt](https://dev.to/rokkhe/nemesiis-cve-2026-142748-and-the-iis-bypass-cve-2026-105519-patch-reboot-hunt-448o)
+- [Why my documenter agent starts from the diff, then checks its own draft](https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm)
+- [Stop Losing Medical Details: Building a Multi-Granular Med-RAG with Qdrant and BGE-M3](https://dev.to/beck_moulton/stop-losing-medical-details-building-a-multi-granular-med-rag-with-qdrant-and-bge-m3-4o96)
+- [OpenAI Says GPT-6 Cyber Adapted an NGINX Exploit During Heavy-Load Tests](https://dev.to/alifar/openai-says-gpt-6-cyber-adapted-an-nginx-exploit-during-heavy-load-tests-oh6)
+- [We switched our local LLM from qwen3-coder 30B to qwen4: re-running the July comparison on 30 tasks](https://dev.to/uehara/we-switched-our-local-llm-from-qwen3-coder-30b-to-qwen4-re-running-the-july-comparison-on-30-tasks-4d2n)
 <!-- BLOG-POST-LIST:END -->
 
 
