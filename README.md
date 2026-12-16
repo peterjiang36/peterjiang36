@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Why my documenter agent starts from the diff, then checks its own draft](https://dev.to/shubham399/why-my-documenter-agent-starts-from-the-diff-then-checks-its-own-draft-3pbm)
-- [Stop Losing Medical Details: Building a Multi-Granular Med-RAG with Qdrant and BGE-M3](https://dev.to/beck_moulton/stop-losing-medical-details-building-a-multi-granular-med-rag-with-qdrant-and-bge-m3-4o96)
-- [OpenAI Says GPT-6 Cyber Adapted an NGINX Exploit During Heavy-Load Tests](https://dev.to/alifar/openai-says-gpt-6-cyber-adapted-an-nginx-exploit-during-heavy-load-tests-oh6)
-- [We switched our local LLM from qwen3-coder 30B to qwen4: re-running the July comparison on 30 tasks](https://dev.to/uehara/we-switched-our-local-llm-from-qwen3-coder-30b-to-qwen4-re-running-the-july-comparison-on-30-tasks-4d2n)
+- [Before you add an index to MySQL, check these three things](https://dev.to/mehmetakar/before-you-add-an-index-to-mysql-check-these-three-things-1bf1)
+- [Monorepo code review: how to set different rules per folder](https://dev.to/ed_dfreitas/monorepo-code-review-how-to-set-different-rules-per-folder-45el)
+- [Hindsight: Agent Memory That Learns, Not Just Recalls](https://dev.to/noor4tech/hindsight-agent-memory-that-learns-not-just-recalls-12b7)
+- [What did you delete that made your project better?](https://dev.to/userxnom/what-did-you-delete-that-made-your-project-better-438a)
 <!-- BLOG-POST-LIST:END -->
 
 
