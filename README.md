@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Before you add an index to MySQL, check these three things](https://dev.to/mehmetakar/before-you-add-an-index-to-mysql-check-these-three-things-1bf1)
-- [Monorepo code review: how to set different rules per folder](https://dev.to/ed_dfreitas/monorepo-code-review-how-to-set-different-rules-per-folder-45el)
-- [Hindsight: Agent Memory That Learns, Not Just Recalls](https://dev.to/noor4tech/hindsight-agent-memory-that-learns-not-just-recalls-12b7)
-- [What did you delete that made your project better?](https://dev.to/userxnom/what-did-you-delete-that-made-your-project-better-438a)
+- [How to Fill a PDF Form for Every Row of a Google Sheet &lpar;n8n, Make or the API, no Acrobat&rpar;](https://dev.to/andrewaidurham/how-to-fill-a-pdf-form-for-every-row-of-a-google-sheet-n8n-make-or-the-api-no-acrobat-o8g)
+- [My Stack Guide Warns About Deploys Only One Person Understands. Mine Only Runs on Node 20.](https://dev.to/nabeelbaghoor/my-stack-guide-warns-about-deploys-only-one-person-understands-mine-only-runs-on-node-20-36h6)
+- [Slimemold Diaries Week 5: Vive la Résistance](https://dev.to/nlsmdn/slimemold-diaries-week-5-vive-la-resistance-2c18)
+- [Adding 24 hours to an 18:00 shift lands it at 19:00 on clock-change day](https://dev.to/onepassapps_42c45928e2170/adding-24-hours-to-an-1800-shift-lands-it-at-1900-on-clock-change-day-58kl)
 <!-- BLOG-POST-LIST:END -->
 
 
