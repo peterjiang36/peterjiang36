@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [رمز QR على شباك الاستقبال: إزاي يقلل الزحمة من غير تطبيق ولا حساب](https://dev.to/doryteam/rmz-qr-l-shbk-lstqbl-zy-yqll-lzhm-mn-gyr-ttbyq-wl-hsb-4lad)
-- [Open JSON &amp; CSV Dataset: 42 U.S. Store Credit Card Bank Domains &amp; 377 Hospital Epic MyChart URLs &lpar;2026&rpar;](https://dev.to/tecupdate/open-json-csv-dataset-42-us-store-credit-card-bank-domains-377-hospital-epic-mychart-urls-25om)
-- [ChangeProof: I taught OpenClaw to prove which dependency releases break you](https://dev.to/jeffreyturov/changeproof-i-taught-openclaw-to-prove-which-dependency-releases-break-you-5aco)
-- [My agent declined an order the warehouse had already filled](https://dev.to/shawnt11/my-agent-declined-an-order-the-warehouse-had-already-filled-574e)
+- [Meet trishul-ram: One Open-Source Engine to Replace Your Telecom Glue](https://dev.to/tosumitdhaka/meet-trishul-ram-one-open-source-engine-to-replace-your-telecom-glue-4p9f)
+- [From Header Name to Security Decision: Tracing CVE-2026-10730 in an Application](https://dev.to/sorrelthorncroft/from-header-name-to-security-decision-tracing-cve-2026-10730-in-an-application-19ap)
+- [Three singers, one camera. The shot that worked wasn&#39;t the one I storyboarded.](https://dev.to/ngtake/three-singers-one-camera-the-shot-that-worked-wasnt-the-one-i-storyboarded-59ac)
+- [Everyone says &#39;keep the same seed.&#39; I tested 3 camera angles — only one thing actually mattered.](https://dev.to/ngtake/everyone-says-keep-the-same-seed-i-tested-3-camera-angles-only-one-thing-actually-mattered-13m9)
 <!-- BLOG-POST-LIST:END -->
 
 
