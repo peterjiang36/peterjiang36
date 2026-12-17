@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [쓸 수 있는 1초당 비용: Seedance 2.5 Flash와 2.0 Fast로 30초 영상 예산 잡기](https://dev.to/modeltunnel_ai_b65e9efdff/sseul-su-issneun-1codang-biyong-seedance-25-flashwa-20-fastro-30co-yeongsang-yesan-jabgi-2394)
-- [使える1秒あたりのコスト：Seedance 2.5 Flash と 2.0 Fast で30秒動画を予算化する](https://dev.to/modeltunnel_ai_b65e9efdff/shi-eru1miao-atarinokosutoseedance-25-flash-to-20-fast-de30miao-dong-hua-woyu-suan-hua-suru-26p3)
-- [What you earn by leaving things on: 10 platforms that pay for bandwidth, storage, and GPU time in Korea &lpar;Dec 2026&rpar;](https://dev.to/jkjung/what-you-earn-by-leaving-things-on-10-platforms-that-pay-for-bandwidth-storage-and-gpu-time-in-1h9b)
-- [98 TZ Portfolio Component Matches Need Version and Ownership Review](https://dev.to/onaeiuspkz/98-tz-portfolio-component-matches-need-version-and-ownership-review-k4o)
+- [رمز QR على شباك الاستقبال: إزاي يقلل الزحمة من غير تطبيق ولا حساب](https://dev.to/doryteam/rmz-qr-l-shbk-lstqbl-zy-yqll-lzhm-mn-gyr-ttbyq-wl-hsb-4lad)
+- [Open JSON &amp; CSV Dataset: 42 U.S. Store Credit Card Bank Domains &amp; 377 Hospital Epic MyChart URLs &lpar;2026&rpar;](https://dev.to/tecupdate/open-json-csv-dataset-42-us-store-credit-card-bank-domains-377-hospital-epic-mychart-urls-25om)
+- [ChangeProof: I taught OpenClaw to prove which dependency releases break you](https://dev.to/jeffreyturov/changeproof-i-taught-openclaw-to-prove-which-dependency-releases-break-you-5aco)
+- [My agent declined an order the warehouse had already filled](https://dev.to/shawnt11/my-agent-declined-an-order-the-warehouse-had-already-filled-574e)
 <!-- BLOG-POST-LIST:END -->
 
 
