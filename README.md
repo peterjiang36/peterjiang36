@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Fill a PDF Form for Every Row of a Google Sheet &lpar;n8n, Make or the API, no Acrobat&rpar;](https://dev.to/andrewaidurham/how-to-fill-a-pdf-form-for-every-row-of-a-google-sheet-n8n-make-or-the-api-no-acrobat-o8g)
-- [My Stack Guide Warns About Deploys Only One Person Understands. Mine Only Runs on Node 20.](https://dev.to/nabeelbaghoor/my-stack-guide-warns-about-deploys-only-one-person-understands-mine-only-runs-on-node-20-36h6)
-- [Slimemold Diaries Week 5: Vive la Résistance](https://dev.to/nlsmdn/slimemold-diaries-week-5-vive-la-resistance-2c18)
-- [Adding 24 hours to an 18:00 shift lands it at 19:00 on clock-change day](https://dev.to/onepassapps_42c45928e2170/adding-24-hours-to-an-1800-shift-lands-it-at-1900-on-clock-change-day-58kl)
+- [쓸 수 있는 1초당 비용: Seedance 2.5 Flash와 2.0 Fast로 30초 영상 예산 잡기](https://dev.to/modeltunnel_ai_b65e9efdff/sseul-su-issneun-1codang-biyong-seedance-25-flashwa-20-fastro-30co-yeongsang-yesan-jabgi-2394)
+- [使える1秒あたりのコスト：Seedance 2.5 Flash と 2.0 Fast で30秒動画を予算化する](https://dev.to/modeltunnel_ai_b65e9efdff/shi-eru1miao-atarinokosutoseedance-25-flash-to-20-fast-de30miao-dong-hua-woyu-suan-hua-suru-26p3)
+- [What you earn by leaving things on: 10 platforms that pay for bandwidth, storage, and GPU time in Korea &lpar;Dec 2026&rpar;](https://dev.to/jkjung/what-you-earn-by-leaving-things-on-10-platforms-that-pay-for-bandwidth-storage-and-gpu-time-in-1h9b)
+- [98 TZ Portfolio Component Matches Need Version and Ownership Review](https://dev.to/onaeiuspkz/98-tz-portfolio-component-matches-need-version-and-ownership-review-k4o)
 <!-- BLOG-POST-LIST:END -->
 
 
