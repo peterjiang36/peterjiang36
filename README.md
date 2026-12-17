@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Meet trishul-ram: One Open-Source Engine to Replace Your Telecom Glue](https://dev.to/tosumitdhaka/meet-trishul-ram-one-open-source-engine-to-replace-your-telecom-glue-4p9f)
-- [From Header Name to Security Decision: Tracing CVE-2026-10730 in an Application](https://dev.to/sorrelthorncroft/from-header-name-to-security-decision-tracing-cve-2026-10730-in-an-application-19ap)
-- [Three singers, one camera. The shot that worked wasn&#39;t the one I storyboarded.](https://dev.to/ngtake/three-singers-one-camera-the-shot-that-worked-wasnt-the-one-i-storyboarded-59ac)
-- [Everyone says &#39;keep the same seed.&#39; I tested 3 camera angles — only one thing actually mattered.](https://dev.to/ngtake/everyone-says-keep-the-same-seed-i-tested-3-camera-angles-only-one-thing-actually-mattered-13m9)
+- [Can AI Really Review Low-Level C? What I Learned from Reviewing a Custom `printf`](https://dev.to/uhavetoforgiveurself/can-ai-really-review-low-level-c-what-i-learned-from-reviewing-a-custom-printf-ej2)
+- [Feed web pages to your RAG chatbot without the junk: HTML to clean Markdown and chunks with one API call](https://dev.to/dealerstealer/feed-web-pages-to-your-rag-chatbot-without-the-junk-html-to-clean-markdown-and-chunks-with-one-api-197l)
+- [CVE-2026-151070 and Broad ZoomEye Visibility: Reading the 1.6 Million Figure](https://dev.to/alexanderhollingsworth/cve-2026-151070-and-broad-zoomeye-visibility-reading-the-16-million-figure-3h4j)
+- [SQL Server Indexes, Views and Stored Procedures: A Beginner Guide](https://dev.to/biglandnetwork/sql-server-indexes-views-and-stored-procedures-a-beginner-guide-38bc)
 <!-- BLOG-POST-LIST:END -->
 
 
