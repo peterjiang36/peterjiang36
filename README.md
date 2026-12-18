@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Your AI assistant has amnesia — here&#39;s the SQLite memory layer I use &lpar;schema + 60 lines of code&rpar;](https://dev.to/prokurorus/your-ai-assistant-has-amnesia-heres-the-sqlite-memory-layer-i-use-schema-60-lines-of-code-3j6e)
-- [A Technical Note on Plots Whose Statistics Are Computed from the Data](https://dev.to/derek_fowler_tech/a-technical-note-on-plots-whose-statistics-are-computed-from-the-data-i6i)
-- [CVE-2026-150630: Why mod_php Scope Changes the Patch Triage](https://dev.to/fredericktolliver/cve-2026-150630-why-modphp-scope-changes-the-patch-triage-59ca)
-- [Cum afișăm corect prețurile serviciilor într-o aplicație JavaScript](https://dev.to/ctlin_3f990dbbf9f4218a2/cum-afisam-corect-preturile-serviciilor-intr-o-aplicatie-javascript-4n23)
+- [Idempotency in Spring Boot: A Timeout Is Not a Failure](https://dev.to/toolstackdev/idempotency-in-spring-boot-a-timeout-is-not-a-failure-417j)
+- [A PCCP is not a retraining licence: define the change boundary before submission](https://dev.to/priya_nair_ree/a-pccp-is-not-a-retraining-licence-define-the-change-boundary-before-submission-572p)
+- [Part 5: The LLM Inference Bottleneck — Prefill vs. Decode and the HBM Wall](https://dev.to/snafkin547/part-5-the-llm-inference-bottleneck-prefill-vs-decode-and-the-hbm-wall-4686)
+- [ETL Interview Questions: why the pipeline has to be rerunnable](https://dev.to/gowthampotureddi/etl-interview-questions-why-the-pipeline-has-to-be-rerunnable-2m4m)
 <!-- BLOG-POST-LIST:END -->
 
 
