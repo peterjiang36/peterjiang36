@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Available API Wallet Balance Checks for Small SaaS Dashboards — Logistics Key Drills](https://dev.to/ignatiuscole6932/available-api-wallet-balance-checks-for-small-saas-dashboards-logistics-key-drills-1k8o)
-- [Quantum research lowers RSA factoring resource needs](https://dev.to/vpodk/quantum-research-lowers-rsa-factoring-resource-needs-3bbi)
-- [Prefix-cache auditing and zero-token repair in an async Python LLM client](https://dev.to/fobf/prefix-cache-auditing-and-zero-token-repair-in-an-async-python-llm-client-1nh6)
-- [Beyond Artificial Intelligence: Why Industrial Physical AI Needs More Than an AI Model](https://dev.to/weaam_hussein_71616d8b6b8/beyond-artificial-intelligence-why-industrial-physical-ai-needs-more-than-an-ai-model-2p86)
+- [You Thought You Mastered CSS… Then You Opened a Modern Stylesheet](https://dev.to/fscss/you-thought-you-mastered-css-then-you-opened-a-modern-stylesheet-5fam)
+- [Configure Automatic Wallet Recharge Settings in a Small SaaS Dashboard — API or Billing](https://dev.to/matsjohansson6547/configure-automatic-wallet-recharge-settings-in-a-small-saas-dashboard-api-or-billing-4h3b)
+- [How to Audit AI Search Crawler Blocks &lpar;OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot&rpar; and llms.txt in Python &lpar;2027&rpar;](https://dev.to/kenllamas/how-to-audit-ai-search-crawler-blocks-oai-searchbot-gptbot-perplexitybot-claudebot-and-4l4m)
+- [Observable Customer Report Recovery Explained Through Retry Safe Scheduling](https://dev.to/vespasianblack3884/observable-customer-report-recovery-explained-through-retry-safe-scheduling-3je7)
 <!-- BLOG-POST-LIST:END -->
 
 
