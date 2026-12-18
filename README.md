@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Can AI Really Review Low-Level C? What I Learned from Reviewing a Custom `printf`](https://dev.to/uhavetoforgiveurself/can-ai-really-review-low-level-c-what-i-learned-from-reviewing-a-custom-printf-ej2)
-- [Feed web pages to your RAG chatbot without the junk: HTML to clean Markdown and chunks with one API call](https://dev.to/dealerstealer/feed-web-pages-to-your-rag-chatbot-without-the-junk-html-to-clean-markdown-and-chunks-with-one-api-197l)
-- [CVE-2026-151070 and Broad ZoomEye Visibility: Reading the 1.6 Million Figure](https://dev.to/alexanderhollingsworth/cve-2026-151070-and-broad-zoomeye-visibility-reading-the-16-million-figure-3h4j)
-- [SQL Server Indexes, Views and Stored Procedures: A Beginner Guide](https://dev.to/biglandnetwork/sql-server-indexes-views-and-stored-procedures-a-beginner-guide-38bc)
+- [Korean e-commerce price research from code: Naver&#39;s API, Coupang&#39;s walls, unit prices](https://dev.to/garamworks/korean-e-commerce-price-research-from-code-navers-api-coupangs-walls-unit-prices-59g2)
+- [When Does an App Need Enterprise-Grade Infrastructure? &lpar;2026&rpar;](https://dev.to/noahcontrolplane/when-does-an-app-need-enterprise-grade-infrastructure-2026-4b50)
+- [What Makes Infrastructure Enterprise Grade? 7 Requirements &lpar;2026&rpar;](https://dev.to/noahcontrolplane/what-makes-infrastructure-enterprise-grade-7-requirements-2026-11f8)
+- [GBase Database: How to Trace a Blocker Chain Using wtlist](https://dev.to/mmllllzcn/gbase-database-how-to-trace-a-blocker-chain-using-wtlist-443e)
 <!-- BLOG-POST-LIST:END -->
 
 
