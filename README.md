@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Idempotency in Spring Boot: A Timeout Is Not a Failure](https://dev.to/toolstackdev/idempotency-in-spring-boot-a-timeout-is-not-a-failure-417j)
-- [A PCCP is not a retraining licence: define the change boundary before submission](https://dev.to/priya_nair_ree/a-pccp-is-not-a-retraining-licence-define-the-change-boundary-before-submission-572p)
-- [Part 5: The LLM Inference Bottleneck — Prefill vs. Decode and the HBM Wall](https://dev.to/snafkin547/part-5-the-llm-inference-bottleneck-prefill-vs-decode-and-the-hbm-wall-4686)
-- [ETL Interview Questions: why the pipeline has to be rerunnable](https://dev.to/gowthampotureddi/etl-interview-questions-why-the-pipeline-has-to-be-rerunnable-2m4m)
+- [Available API Wallet Balance Checks for Small SaaS Dashboards — Logistics Key Drills](https://dev.to/ignatiuscole6932/available-api-wallet-balance-checks-for-small-saas-dashboards-logistics-key-drills-1k8o)
+- [Quantum research lowers RSA factoring resource needs](https://dev.to/vpodk/quantum-research-lowers-rsa-factoring-resource-needs-3bbi)
+- [Prefix-cache auditing and zero-token repair in an async Python LLM client](https://dev.to/fobf/prefix-cache-auditing-and-zero-token-repair-in-an-async-python-llm-client-1nh6)
+- [Beyond Artificial Intelligence: Why Industrial Physical AI Needs More Than an AI Model](https://dev.to/weaam_hussein_71616d8b6b8/beyond-artificial-intelligence-why-industrial-physical-ai-needs-more-than-an-ai-model-2p86)
 <!-- BLOG-POST-LIST:END -->
 
 
