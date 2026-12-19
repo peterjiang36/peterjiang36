@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [I Built a Metallurgy Studio in Rust: Meet FerrumLab](https://dev.to/was_wicker/i-built-a-metallurgy-studio-in-rust-meet-ferrumlab-ohe)
-- [Core Line: a browser digging game built with 3 LLMs](https://dev.to/dalgiskdev/core-line-a-browser-digging-game-built-with-3-llms-i5j)
-- [🐍 ReptClip Users &amp; Contributors, This Org Is Yours. Welcome!](https://dev.to/reptclip/reptclip-users-contributors-this-org-is-yours-welcome-5464)
-- [I Clean Junk Files on My Android Phone With a 30-Line Python Script in Termux](https://dev.to/shahi_imran_934a8b1ee728b/i-clean-junk-files-on-my-android-phone-with-a-30-line-python-script-in-termux-lne)
+- [I built 7 zero-dependency CLI tools in Rust &amp; Node.js for everyday dev workflows](https://dev.to/sir_36/i-built-7-zero-dependency-cli-tools-in-rust-nodejs-for-everyday-dev-workflows-3o84)
+- [Fix Metrolist Crackling on Linux: Find PipeWire Xruns With pw-top](https://dev.to/faustzero1/fix-metrolist-crackling-on-linux-find-pipewire-xruns-with-pw-top-1747)
+- [I built a contrast checker that tells you the closest color that passes](https://dev.to/kzwiep/i-built-a-contrast-checker-that-tells-you-the-closest-color-that-passes-f7)
+- [hit: check, render and review Instagram Reels from the command line](https://dev.to/slime_scout/hit-check-render-and-review-instagram-reels-from-the-command-line-504c)
 <!-- BLOG-POST-LIST:END -->
 
 
