@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [I built 7 zero-dependency CLI tools in Rust &amp; Node.js for everyday dev workflows](https://dev.to/sir_36/i-built-7-zero-dependency-cli-tools-in-rust-nodejs-for-everyday-dev-workflows-3o84)
-- [Fix Metrolist Crackling on Linux: Find PipeWire Xruns With pw-top](https://dev.to/faustzero1/fix-metrolist-crackling-on-linux-find-pipewire-xruns-with-pw-top-1747)
-- [I built a contrast checker that tells you the closest color that passes](https://dev.to/kzwiep/i-built-a-contrast-checker-that-tells-you-the-closest-color-that-passes-f7)
-- [hit: check, render and review Instagram Reels from the command line](https://dev.to/slime_scout/hit-check-render-and-review-instagram-reels-from-the-command-line-504c)
+- [Catch every website lead in a Google Sheet with a drafted reply &lpar;free n8n workflow&rpar;](https://dev.to/oj1596/catch-every-website-lead-in-a-google-sheet-with-a-drafted-reply-free-n8n-workflow-39bp)
+- [Go Multipart File Upload: One Tenant Part with Ownership Checks Explained](https://dev.to/carterhughes6853/go-multipart-file-upload-one-tenant-part-with-ownership-checks-explained-4lim)
+- [Human hand-off for AI agents: logins, 2FA and CAPTCHAs](https://dev.to/gobrowz/human-hand-off-for-ai-agents-logins-2fa-and-captchas-4188)
+- [How is sand converted into a computer chip?](https://dev.to/embeddskills_50e419edd868/how-is-sand-converted-into-a-computer-chip-1j26)
 <!-- BLOG-POST-LIST:END -->
 
 
