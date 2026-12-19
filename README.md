@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [You Thought You Mastered CSS… Then You Opened a Modern Stylesheet](https://dev.to/fscss/you-thought-you-mastered-css-then-you-opened-a-modern-stylesheet-5fam)
-- [Configure Automatic Wallet Recharge Settings in a Small SaaS Dashboard — API or Billing](https://dev.to/matsjohansson6547/configure-automatic-wallet-recharge-settings-in-a-small-saas-dashboard-api-or-billing-4h3b)
-- [How to Audit AI Search Crawler Blocks &lpar;OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot&rpar; and llms.txt in Python &lpar;2027&rpar;](https://dev.to/kenllamas/how-to-audit-ai-search-crawler-blocks-oai-searchbot-gptbot-perplexitybot-claudebot-and-4l4m)
-- [Observable Customer Report Recovery Explained Through Retry Safe Scheduling](https://dev.to/vespasianblack3884/observable-customer-report-recovery-explained-through-retry-safe-scheduling-3je7)
+- [Building a Killa to Square Feet &amp; Residential Plot Subdivision Engine in TypeScript](https://dev.to/omnitoolsnet/building-a-killa-to-square-feet-residential-plot-subdivision-engine-in-typescript-13n0)
+- [Evaluating User-Defined Spreadsheet Formulas Safely Without eval&lpar;&rpar; Using a Shunting-Yard AST in TypeScript](https://dev.to/anerasai/evaluating-user-defined-spreadsheet-formulas-safely-without-eval-using-a-shunting-yard-ast-in-417f)
+- [Building a Zero-Dependency SVG Door Handing Converter &lpar;US ANSI vs DIN 107 vs UK HTM 59 vs ISO&rpar; and Open Sizing Dataset](https://dev.to/dooream/building-a-zero-dependency-svg-door-handing-converter-us-ansi-vs-din-107-vs-uk-htm-59-vs-iso-and-48ea)
+- [I built a free, privacy-first suite of marketing &amp; business calculators that runs 100% in your browser](https://dev.to/digitalfahad/i-built-a-free-privacy-first-suite-of-marketing-business-calculators-that-runs-100-in-your-1ekb)
 <!-- BLOG-POST-LIST:END -->
 
 
