@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Building a Killa to Square Feet &amp; Residential Plot Subdivision Engine in TypeScript](https://dev.to/omnitoolsnet/building-a-killa-to-square-feet-residential-plot-subdivision-engine-in-typescript-13n0)
-- [Evaluating User-Defined Spreadsheet Formulas Safely Without eval&lpar;&rpar; Using a Shunting-Yard AST in TypeScript](https://dev.to/anerasai/evaluating-user-defined-spreadsheet-formulas-safely-without-eval-using-a-shunting-yard-ast-in-417f)
-- [Building a Zero-Dependency SVG Door Handing Converter &lpar;US ANSI vs DIN 107 vs UK HTM 59 vs ISO&rpar; and Open Sizing Dataset](https://dev.to/dooream/building-a-zero-dependency-svg-door-handing-converter-us-ansi-vs-din-107-vs-uk-htm-59-vs-iso-and-48ea)
-- [I built a free, privacy-first suite of marketing &amp; business calculators that runs 100% in your browser](https://dev.to/digitalfahad/i-built-a-free-privacy-first-suite-of-marketing-business-calculators-that-runs-100-in-your-1ekb)
+- [I Built a Metallurgy Studio in Rust: Meet FerrumLab](https://dev.to/was_wicker/i-built-a-metallurgy-studio-in-rust-meet-ferrumlab-ohe)
+- [Core Line: a browser digging game built with 3 LLMs](https://dev.to/dalgiskdev/core-line-a-browser-digging-game-built-with-3-llms-i5j)
+- [🐍 ReptClip Users &amp; Contributors, This Org Is Yours. Welcome!](https://dev.to/reptclip/reptclip-users-contributors-this-org-is-yours-welcome-5464)
+- [I Clean Junk Files on My Android Phone With a 30-Line Python Script in Termux](https://dev.to/shahi_imran_934a8b1ee728b/i-clean-junk-files-on-my-android-phone-with-a-30-line-python-script-in-termux-lne)
 <!-- BLOG-POST-LIST:END -->
 
 
