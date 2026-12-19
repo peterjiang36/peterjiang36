@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Catch every website lead in a Google Sheet with a drafted reply &lpar;free n8n workflow&rpar;](https://dev.to/oj1596/catch-every-website-lead-in-a-google-sheet-with-a-drafted-reply-free-n8n-workflow-39bp)
-- [Go Multipart File Upload: One Tenant Part with Ownership Checks Explained](https://dev.to/carterhughes6853/go-multipart-file-upload-one-tenant-part-with-ownership-checks-explained-4lim)
-- [Human hand-off for AI agents: logins, 2FA and CAPTCHAs](https://dev.to/gobrowz/human-hand-off-for-ai-agents-logins-2fa-and-captchas-4188)
-- [How is sand converted into a computer chip?](https://dev.to/embeddskills_50e419edd868/how-is-sand-converted-into-a-computer-chip-1j26)
+- [Building an Agent-Native ISO/IEC 17025 Calibration Lab Directory &amp; MCP v2 Server at $0/mo on Cloudflare](https://dev.to/cesar_schiavoni_6e71fbad0/building-an-agent-native-isoiec-17025-calibration-lab-directory-mcp-v2-server-at-0mo-on-2i5p)
+- [Zero GC by Construction: A Java 17 A/B Multicast Arbitrator and an Off-Heap Order Book](https://dev.to/anshsaxena05/zero-gc-by-construction-a-java-17-ab-multicast-arbitrator-and-an-off-heap-order-book-4oi8)
+- [How we made story characters remember what you did &lpar;and the 300-character bug that broke it&rpar;](https://dev.to/storyxworld/how-we-made-story-characters-remember-what-you-did-and-the-300-character-bug-that-broke-it-2o3i)
+- [Customer PDF Document Workflow: Rotate Pages and Verify the Resulting Artifact](https://dev.to/ellsworthpierce7528/customer-pdf-document-workflow-rotate-pages-and-verify-the-resulting-artifact-41bf)
 <!-- BLOG-POST-LIST:END -->
 
 
