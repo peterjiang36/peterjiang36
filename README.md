@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Building an Agent-Native ISO/IEC 17025 Calibration Lab Directory &amp; MCP v2 Server at $0/mo on Cloudflare](https://dev.to/cesar_schiavoni_6e71fbad0/building-an-agent-native-isoiec-17025-calibration-lab-directory-mcp-v2-server-at-0mo-on-2i5p)
-- [Zero GC by Construction: A Java 17 A/B Multicast Arbitrator and an Off-Heap Order Book](https://dev.to/anshsaxena05/zero-gc-by-construction-a-java-17-ab-multicast-arbitrator-and-an-off-heap-order-book-4oi8)
-- [How we made story characters remember what you did &lpar;and the 300-character bug that broke it&rpar;](https://dev.to/storyxworld/how-we-made-story-characters-remember-what-you-did-and-the-300-character-bug-that-broke-it-2o3i)
-- [Customer PDF Document Workflow: Rotate Pages and Verify the Resulting Artifact](https://dev.to/ellsworthpierce7528/customer-pdf-document-workflow-rotate-pages-and-verify-the-resulting-artifact-41bf)
+- [Bot eating CPU: read the stack with py-spy](https://dev.to/mamalubitlal/bot-eating-cpu-read-the-stack-with-py-spy-9n4)
+- [Rancher Fleet Trusted a Downstream Cluster&#39;s Status Namespace](https://dev.to/nathanieldunderwood/rancher-fleet-trusted-a-downstream-clusters-status-namespace-232a)
+- [Acknowledge Processed Messages in Background Work Queues — 5 Side Effect Tests Explained](https://dev.to/oskarholm4968/acknowledge-processed-messages-in-background-work-queues-5-side-effect-tests-explained-kgl)
+- [How we turn a spoken screen recording into a GitHub issue](https://dev.to/toolguava/how-we-turn-a-spoken-screen-recording-into-a-github-issue-4h3e)
 <!-- BLOG-POST-LIST:END -->
 
 
