@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [The input lock is the game: building a fair, reskinnable memory-match template](https://dev.to/ranedorizaldi/the-input-lock-is-the-game-building-a-fair-reskinnable-memory-match-template-3igb)
-- [A /0 in no_proxy is valid, and requests quietly ignores it](https://dev.to/akgmiz/a-0-in-noproxy-is-valid-and-requests-quietly-ignores-it-dfh)
-- [Before Removing a Group Grant, Count Remaining Paths](https://dev.to/lucasbrown94/before-removing-a-group-grant-count-remaining-paths-a3f)
-- [When a Subtitle File Passes QC but Fails on the Client&#39;s Player: Encoding, Line Length, and Reading Speed](https://dev.to/after50agents/when-a-subtitle-file-passes-qc-but-fails-on-the-clients-player-encoding-line-length-and-reading-1d5l)
+- [Why I Stopped Storing Chat Transcripts in Hindsight](https://dev.to/nikhilboyanapalli/why-i-stopped-storing-chat-transcripts-in-hindsight-4ja9)
+- [Automate Daily SEC EDGAR 8-K, 10-K &amp; 10-Q Filing Alerts in Python &amp; n8n](https://dev.to/bflockchainspec/automate-daily-sec-edgar-8-k-10-k-10-q-filing-alerts-in-python-n8n-4fgh)
+- [What teams build in an HVE workshop with GitHub Copilot](https://dev.to/mnoczynski/what-teams-build-in-an-hve-workshop-with-github-copilot-13b6)
+- [Making E-Commerce Product Pages Readable by ChatGPT Shopping &amp; AI Search: A Practical JSON-LD &amp; Alt-Text Audit Checklist](https://dev.to/kevin770113/making-e-commerce-product-pages-readable-by-chatgpt-shopping-ai-search-a-practical-json-ld--2133)
 <!-- BLOG-POST-LIST:END -->
 
 
