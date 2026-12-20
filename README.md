@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Why I Stopped Storing Chat Transcripts in Hindsight](https://dev.to/nikhilboyanapalli/why-i-stopped-storing-chat-transcripts-in-hindsight-4ja9)
-- [Automate Daily SEC EDGAR 8-K, 10-K &amp; 10-Q Filing Alerts in Python &amp; n8n](https://dev.to/bflockchainspec/automate-daily-sec-edgar-8-k-10-k-10-q-filing-alerts-in-python-n8n-4fgh)
-- [What teams build in an HVE workshop with GitHub Copilot](https://dev.to/mnoczynski/what-teams-build-in-an-hve-workshop-with-github-copilot-13b6)
-- [Making E-Commerce Product Pages Readable by ChatGPT Shopping &amp; AI Search: A Practical JSON-LD &amp; Alt-Text Audit Checklist](https://dev.to/kevin770113/making-e-commerce-product-pages-readable-by-chatgpt-shopping-ai-search-a-practical-json-ld--2133)
+- [From RAISE NOTICE to Visual Debugging: How to Troubleshoot PostgreSQL Functions More Efficiently](https://dev.to/samantha_brauer/from-raise-notice-to-visual-debugging-how-to-troubleshoot-postgresql-functions-more-efficiently-1n7h)
+- [Semantic Cache en producción: cómo ahorrar latencia y tokens sin servir falsos positivos ni mezclar tenants](https://dev.to/miguelbc7/semantic-cache-en-produccion-como-ahorrar-latencia-y-tokens-sin-servir-falsos-positivos-ni-mezclar-10hl)
+- [Node.js: Safely Empty and Delete Temporary File Buckets for Tenant Retention](https://dev.to/mortimernilsson7694/nodejs-safely-empty-and-delete-temporary-file-buckets-for-tenant-retention-1op)
+- [I just keep going back to the same things...](https://dev.to/gasik1417/i-just-keep-going-back-to-the-same-things-h6j)
 <!-- BLOG-POST-LIST:END -->
 
 
