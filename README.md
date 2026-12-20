@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [From RAISE NOTICE to Visual Debugging: How to Troubleshoot PostgreSQL Functions More Efficiently](https://dev.to/samantha_brauer/from-raise-notice-to-visual-debugging-how-to-troubleshoot-postgresql-functions-more-efficiently-1n7h)
-- [Semantic Cache en producción: cómo ahorrar latencia y tokens sin servir falsos positivos ni mezclar tenants](https://dev.to/miguelbc7/semantic-cache-en-produccion-como-ahorrar-latencia-y-tokens-sin-servir-falsos-positivos-ni-mezclar-10hl)
-- [Node.js: Safely Empty and Delete Temporary File Buckets for Tenant Retention](https://dev.to/mortimernilsson7694/nodejs-safely-empty-and-delete-temporary-file-buckets-for-tenant-retention-1op)
-- [I just keep going back to the same things...](https://dev.to/gasik1417/i-just-keep-going-back-to-the-same-things-h6j)
+- [Why I Refuse to Let AI Inpainting Touch Seams in an iOS Long-Screenshot Stitcher](https://dev.to/feng_zhang/why-i-refuse-to-let-ai-inpainting-touch-seams-in-an-ios-long-screenshot-stitcher-5579)
+- [The Buyer Wanted Vectors, So We Shipped the 1280 720 Cover Anyway — Here&#39;s Why**](https://dev.to/revanzart/the-buyer-wanted-vectors-so-we-shipped-the-1280-720-cover-anyway-heres-why-1nnk)
+- [720 Or 600 600: How Pack_Product.py Renders Both Covers And Thumbnails With Pillow](https://dev.to/revanzart/720-or-600-600-how-packproductpy-renders-both-covers-and-thumbnails-with-pillow-hde)
+- [List Queue Messages After Worker Retries: Fintech Dead-Letter Replay Review](https://dev.to/fitzgeraldblake3561/list-queue-messages-after-worker-retries-fintech-dead-letter-replay-review-56i5)
 <!-- BLOG-POST-LIST:END -->
 
 
