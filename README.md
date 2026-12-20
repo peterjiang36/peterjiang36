@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Bot eating CPU: read the stack with py-spy](https://dev.to/mamalubitlal/bot-eating-cpu-read-the-stack-with-py-spy-9n4)
-- [Rancher Fleet Trusted a Downstream Cluster&#39;s Status Namespace](https://dev.to/nathanieldunderwood/rancher-fleet-trusted-a-downstream-clusters-status-namespace-232a)
-- [Acknowledge Processed Messages in Background Work Queues — 5 Side Effect Tests Explained](https://dev.to/oskarholm4968/acknowledge-processed-messages-in-background-work-queues-5-side-effect-tests-explained-kgl)
-- [How we turn a spoken screen recording into a GitHub issue](https://dev.to/toolguava/how-we-turn-a-spoken-screen-recording-into-a-github-issue-4h3e)
+- [The input lock is the game: building a fair, reskinnable memory-match template](https://dev.to/ranedorizaldi/the-input-lock-is-the-game-building-a-fair-reskinnable-memory-match-template-3igb)
+- [A /0 in no_proxy is valid, and requests quietly ignores it](https://dev.to/akgmiz/a-0-in-noproxy-is-valid-and-requests-quietly-ignores-it-dfh)
+- [Before Removing a Group Grant, Count Remaining Paths](https://dev.to/lucasbrown94/before-removing-a-group-grant-count-remaining-paths-a3f)
+- [When a Subtitle File Passes QC but Fails on the Client&#39;s Player: Encoding, Line Length, and Reading Speed](https://dev.to/after50agents/when-a-subtitle-file-passes-qc-but-fails-on-the-clients-player-encoding-line-length-and-reading-1d5l)
 <!-- BLOG-POST-LIST:END -->
 
 
