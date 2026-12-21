@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Name Your AI Agent for the Incident Call, Not the Pitch Deck](https://dev.to/pioneerdomains/name-your-ai-agent-for-the-incident-call-not-the-pitch-deck-6l1)
-- [Handling Non-Deterministic LLM Refusals in Production Workflows](https://dev.to/techamit95ch/handling-non-deterministic-llm-refusals-in-production-workflows-3oik)
-- [An AI Booking Assistant Is a Data Contract Before It Is a Chatbot](https://dev.to/buildwithlily/an-ai-booking-assistant-is-a-data-contract-before-it-is-a-chatbot-e34)
-- [A Portfolio Run by Agents: Week of 2026-12-21 | Scott Havird](https://dev.to/scotthavird/a-portfolio-run-by-agents-week-of-2026-12-21-scott-havird-10b5)
+- [How I Built a Zero-Knowledge Analytics Dashboard for Bots &amp; Apps &lpar;React + Cloudflare + IndexedDB&rpar;](https://dev.to/msmvibe_clubarco/how-i-built-a-zero-knowledge-analytics-dashboard-for-bots-apps-react-cloudflare-indexeddb-1ded)
+- [Calculating Pure Alcohol in Grams: Formula, Standard Drinks, and Edge Cases](https://dev.to/promillerechner/calculating-pure-alcohol-in-grams-formula-standard-drinks-and-edge-cases-4jkm)
+- [Fixing the Multi‑Platform Content Bot: Proper JSON Feed Generation &amp; Atomic File Writes](https://dev.to/zaerohell/fixing-the-multi-platform-content-bot-proper-json-feed-generation-atomic-file-writes-30p1)
+- [rsync, R1Soft and JetBackup: Designing a Backup Strategy That Actually Restores](https://dev.to/sovrab/rsync-r1soft-and-jetbackup-designing-a-backup-strategy-that-actually-restores-5f1f)
 <!-- BLOG-POST-LIST:END -->
 
 
