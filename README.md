@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Naukri JobSpeak Oct–Nov 2026 — Fresher Hiring Flat, AI/ML Jobs Up 20%](https://dev.to/skills101india/naukri-jobspeak-oct-nov-2026-fresher-hiring-flat-aiml-jobs-up-20-f2g)
-- [I Was Interviewed In Write While True: Writing Books, Blogging, and Getting Started as a Writer](https://dev.to/canro91/i-was-interviewed-in-write-while-true-writing-books-blogging-and-getting-started-as-a-writer-4od4)
-- [Bedrock calls were starving our gunicorn workers](https://dev.to/babyhuey/bedrock-calls-were-starving-our-gunicorn-workers-2ell)
-- [Does Batch Size Help Prompt Processing?](https://dev.to/rachmatfebrianto/does-batch-size-help-prompt-processing-2o8b)
+- [Name Your AI Agent for the Incident Call, Not the Pitch Deck](https://dev.to/pioneerdomains/name-your-ai-agent-for-the-incident-call-not-the-pitch-deck-6l1)
+- [Handling Non-Deterministic LLM Refusals in Production Workflows](https://dev.to/techamit95ch/handling-non-deterministic-llm-refusals-in-production-workflows-3oik)
+- [An AI Booking Assistant Is a Data Contract Before It Is a Chatbot](https://dev.to/buildwithlily/an-ai-booking-assistant-is-a-data-contract-before-it-is-a-chatbot-e34)
+- [A Portfolio Run by Agents: Week of 2026-12-21 | Scott Havird](https://dev.to/scotthavird/a-portfolio-run-by-agents-week-of-2026-12-21-scott-havird-10b5)
 <!-- BLOG-POST-LIST:END -->
 
 
