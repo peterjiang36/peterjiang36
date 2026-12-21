@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Why I Refuse to Let AI Inpainting Touch Seams in an iOS Long-Screenshot Stitcher](https://dev.to/feng_zhang/why-i-refuse-to-let-ai-inpainting-touch-seams-in-an-ios-long-screenshot-stitcher-5579)
-- [The Buyer Wanted Vectors, So We Shipped the 1280 720 Cover Anyway — Here&#39;s Why**](https://dev.to/revanzart/the-buyer-wanted-vectors-so-we-shipped-the-1280-720-cover-anyway-heres-why-1nnk)
-- [720 Or 600 600: How Pack_Product.py Renders Both Covers And Thumbnails With Pillow](https://dev.to/revanzart/720-or-600-600-how-packproductpy-renders-both-covers-and-thumbnails-with-pillow-hde)
-- [List Queue Messages After Worker Retries: Fintech Dead-Letter Replay Review](https://dev.to/fitzgeraldblake3561/list-queue-messages-after-worker-retries-fintech-dead-letter-replay-review-56i5)
+- [Naukri JobSpeak Oct–Nov 2026 — Fresher Hiring Flat, AI/ML Jobs Up 20%](https://dev.to/skills101india/naukri-jobspeak-oct-nov-2026-fresher-hiring-flat-aiml-jobs-up-20-f2g)
+- [I Was Interviewed In Write While True: Writing Books, Blogging, and Getting Started as a Writer](https://dev.to/canro91/i-was-interviewed-in-write-while-true-writing-books-blogging-and-getting-started-as-a-writer-4od4)
+- [Bedrock calls were starving our gunicorn workers](https://dev.to/babyhuey/bedrock-calls-were-starving-our-gunicorn-workers-2ell)
+- [Does Batch Size Help Prompt Processing?](https://dev.to/rachmatfebrianto/does-batch-size-help-prompt-processing-2o8b)
 <!-- BLOG-POST-LIST:END -->
 
 
