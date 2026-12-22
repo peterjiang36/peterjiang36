@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Self-Host LiteLLM: One API and Per-App Budgets for Every LLM](https://dev.to/alphasec/self-host-litellm-one-api-and-per-app-budgets-for-every-llm-40o1)
-- [Nuxt runtimeConfig Schemas: Fail the Boot, Not the Checkout](https://dev.to/grimicorn/nuxt-runtimeconfig-schemas-fail-the-boot-not-the-checkout-15b6)
-- [On a phone our Pro plan card is first on screen and second in the DOM, so pressing Tab goes down, up, then down again](https://dev.to/daniel_pertu/on-a-phone-our-pro-plan-card-is-first-on-screen-and-second-in-the-dom-so-pressing-tab-goes-down-4hil)
-- [How we compress a PDF to an exact size &lpar;100 KB&rpar; entirely in the browser](https://dev.to/docyvo/how-we-compress-a-pdf-to-an-exact-size-100-kb-entirely-in-the-browser-319i)
+- [Agent Sandboxes: Durable State for Long-Running Work](https://dev.to/neticslabs/agent-sandboxes-durable-state-for-long-running-work-59cb)
+- [Spreadsheet Word PDF Workflow for NGO Grant Documentation](https://dev.to/docxforgepro/spreadsheet-word-pdf-workflow-for-ngo-grant-documentation-5fbk)
+- [AI Quote Automation: Pricing Rules and Approval](https://dev.to/mecanik-dev/ai-quote-automation-pricing-rules-and-approval-2j8n)
+- [Get paid to turn messy PDFs into clean spreadsheets &lpar;with 2 free tools&rpar;](https://dev.to/ianwieds/get-paid-to-turn-messy-pdfs-into-clean-spreadsheets-with-2-free-tools-fnm)
 <!-- BLOG-POST-LIST:END -->
 
 
