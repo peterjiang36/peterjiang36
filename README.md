@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [How I Built a Zero-Knowledge Analytics Dashboard for Bots &amp; Apps &lpar;React + Cloudflare + IndexedDB&rpar;](https://dev.to/msmvibe_clubarco/how-i-built-a-zero-knowledge-analytics-dashboard-for-bots-apps-react-cloudflare-indexeddb-1ded)
-- [Calculating Pure Alcohol in Grams: Formula, Standard Drinks, and Edge Cases](https://dev.to/promillerechner/calculating-pure-alcohol-in-grams-formula-standard-drinks-and-edge-cases-4jkm)
-- [Fixing the Multi‑Platform Content Bot: Proper JSON Feed Generation &amp; Atomic File Writes](https://dev.to/zaerohell/fixing-the-multi-platform-content-bot-proper-json-feed-generation-atomic-file-writes-30p1)
-- [rsync, R1Soft and JetBackup: Designing a Backup Strategy That Actually Restores](https://dev.to/sovrab/rsync-r1soft-and-jetbackup-designing-a-backup-strategy-that-actually-restores-5f1f)
+- [How Node.js Separates User Submitted Text Screening From Authentication Before Release](https://dev.to/pernilsson3147/how-nodejs-separates-user-submitted-text-screening-from-authentication-before-release-4h4b)
+- [Find the real size of an SVG and trim its blank space in the browser, no library](https://dev.to/rel8ble/find-the-real-size-of-an-svg-and-trim-its-blank-space-in-the-browser-no-library-1imn)
+- [Interceptor&#39;s local WebSocket daemon trusted any origin](https://dev.to/johnettagaweraks/interceptors-local-websocket-daemon-trusted-any-origin-497o)
+- [Auditing Open Graph and Twitter Card Metadata Across a Site&#39;s Sitemap in Python](https://dev.to/robert_screenshotrender/auditing-open-graph-and-twitter-card-metadata-across-a-sites-sitemap-in-python-1pne)
 <!-- BLOG-POST-LIST:END -->
 
 
