@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [How Node.js Separates User Submitted Text Screening From Authentication Before Release](https://dev.to/pernilsson3147/how-nodejs-separates-user-submitted-text-screening-from-authentication-before-release-4h4b)
-- [Find the real size of an SVG and trim its blank space in the browser, no library](https://dev.to/rel8ble/find-the-real-size-of-an-svg-and-trim-its-blank-space-in-the-browser-no-library-1imn)
-- [Interceptor&#39;s local WebSocket daemon trusted any origin](https://dev.to/johnettagaweraks/interceptors-local-websocket-daemon-trusted-any-origin-497o)
-- [Auditing Open Graph and Twitter Card Metadata Across a Site&#39;s Sitemap in Python](https://dev.to/robert_screenshotrender/auditing-open-graph-and-twitter-card-metadata-across-a-sites-sitemap-in-python-1pne)
+- [Self-Host LiteLLM: One API and Per-App Budgets for Every LLM](https://dev.to/alphasec/self-host-litellm-one-api-and-per-app-budgets-for-every-llm-40o1)
+- [Nuxt runtimeConfig Schemas: Fail the Boot, Not the Checkout](https://dev.to/grimicorn/nuxt-runtimeconfig-schemas-fail-the-boot-not-the-checkout-15b6)
+- [On a phone our Pro plan card is first on screen and second in the DOM, so pressing Tab goes down, up, then down again](https://dev.to/daniel_pertu/on-a-phone-our-pro-plan-card-is-first-on-screen-and-second-in-the-dom-so-pressing-tab-goes-down-4hil)
+- [How we compress a PDF to an exact size &lpar;100 KB&rpar; entirely in the browser](https://dev.to/docyvo/how-we-compress-a-pdf-to-an-exact-size-100-kb-entirely-in-the-browser-319i)
 <!-- BLOG-POST-LIST:END -->
 
 
