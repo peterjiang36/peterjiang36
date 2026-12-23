@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Agent Sandboxes: Durable State for Long-Running Work](https://dev.to/neticslabs/agent-sandboxes-durable-state-for-long-running-work-59cb)
-- [Spreadsheet Word PDF Workflow for NGO Grant Documentation](https://dev.to/docxforgepro/spreadsheet-word-pdf-workflow-for-ngo-grant-documentation-5fbk)
-- [AI Quote Automation: Pricing Rules and Approval](https://dev.to/mecanik-dev/ai-quote-automation-pricing-rules-and-approval-2j8n)
-- [Get paid to turn messy PDFs into clean spreadsheets &lpar;with 2 free tools&rpar;](https://dev.to/ianwieds/get-paid-to-turn-messy-pdfs-into-clean-spreadsheets-with-2-free-tools-fnm)
+- [The launch-day handoff doc I send every client after moving them off WordPress](https://dev.to/lincchad/the-launch-day-handoff-doc-i-send-every-client-after-moving-them-off-wordpress-5g05)
+- [A vault and a cage for Claude Code: an encrypted disk that hides the rest of your Mac from the agent](https://dev.to/sergeypetrukovich/a-vault-and-a-cage-for-claude-code-an-encrypted-disk-that-hides-the-rest-of-your-mac-from-the-agent-41ll)
+- [What fits in 96 GB? Sizing LLMs for an RTX PRO 6000 Blackwell before you rent one &lpar;Python, December 2026&rpar;](https://dev.to/everxcloud/what-fits-in-96-gb-sizing-llms-for-an-rtx-pro-6000-blackwell-before-you-rent-one-python-december-456k)
+- [Minotauris is a desktop agent harness: an extension can add a tool, a workspace, or its own window](https://dev.to/ricky_ff_16878ab8c0b0d4d8/minotauris-is-a-desktop-agent-harness-an-extension-can-add-a-tool-a-workspace-or-its-own-window-8kd)
 <!-- BLOG-POST-LIST:END -->
 
 
