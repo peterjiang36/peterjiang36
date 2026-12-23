@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Chrome said Secure DNS was on. Cloudflare said it wasn&#39;t.](https://dev.to/sahab_umarumar_45999e769/chrome-said-secure-dns-was-on-cloudflare-said-it-wasnt-3joa)
-- [My VPS Had No Backups, So I Fit ~800 GB of Encrypted Ones Into ~20 GB of Google Drive](https://dev.to/absolutepraya/my-vps-had-no-backups-so-i-fit-800-gb-of-encrypted-ones-into-20-gb-of-google-drive-570b)
-- [Hot Food, Idle Riders: How Delivery Apps Decide Who Picks Up Your Order](https://dev.to/aj0070/hot-food-idle-riders-how-delivery-apps-decide-who-picks-up-your-order-3m63)
-- [A Year of AI Subscriptions Before the First Sale — An Indie Developer’s 2026 Budget](https://dev.to/xiaodong_zhang_bd8dc835b3/a-year-of-ai-subscriptions-before-the-first-sale-an-indie-developers-2026-budget-1dhp)
+- [Visual Review for Playwright in GitHub Actions Pull Requests](https://dev.to/rennechr/visual-review-for-playwright-in-github-actions-pull-requests-382g)
+- [What AI visibility &lpar;GEO&rpar; tools cost in 2026: published prices of 17 tools](https://dev.to/avirel/what-ai-visibility-geo-tools-cost-in-2026-published-prices-of-17-tools-2m4n)
+- [AI Agent Failure Recovery Is an OS Property](https://dev.to/mutageniclabs/ai-agent-failure-recovery-is-an-os-property-3127)
+- [Why AI Forgets Mid-Chat: Tokens, Context Windows &amp; the &quot;Office Desk&quot; Model &lpar;AI for Noobs Ep. 4&rpar;](https://dev.to/juno_08ca200da8eaaaa4a819/why-ai-forgets-mid-chat-tokens-context-windows-the-office-desk-model-ai-for-noobs-ep-4-3n87)
 <!-- BLOG-POST-LIST:END -->
 
 
