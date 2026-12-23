@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [The launch-day handoff doc I send every client after moving them off WordPress](https://dev.to/lincchad/the-launch-day-handoff-doc-i-send-every-client-after-moving-them-off-wordpress-5g05)
-- [A vault and a cage for Claude Code: an encrypted disk that hides the rest of your Mac from the agent](https://dev.to/sergeypetrukovich/a-vault-and-a-cage-for-claude-code-an-encrypted-disk-that-hides-the-rest-of-your-mac-from-the-agent-41ll)
-- [What fits in 96 GB? Sizing LLMs for an RTX PRO 6000 Blackwell before you rent one &lpar;Python, December 2026&rpar;](https://dev.to/everxcloud/what-fits-in-96-gb-sizing-llms-for-an-rtx-pro-6000-blackwell-before-you-rent-one-python-december-456k)
-- [Minotauris is a desktop agent harness: an extension can add a tool, a workspace, or its own window](https://dev.to/ricky_ff_16878ab8c0b0d4d8/minotauris-is-a-desktop-agent-harness-an-extension-can-add-a-tool-a-workspace-or-its-own-window-8kd)
+- [Chrome said Secure DNS was on. Cloudflare said it wasn&#39;t.](https://dev.to/sahab_umarumar_45999e769/chrome-said-secure-dns-was-on-cloudflare-said-it-wasnt-3joa)
+- [My VPS Had No Backups, So I Fit ~800 GB of Encrypted Ones Into ~20 GB of Google Drive](https://dev.to/absolutepraya/my-vps-had-no-backups-so-i-fit-800-gb-of-encrypted-ones-into-20-gb-of-google-drive-570b)
+- [Hot Food, Idle Riders: How Delivery Apps Decide Who Picks Up Your Order](https://dev.to/aj0070/hot-food-idle-riders-how-delivery-apps-decide-who-picks-up-your-order-3m63)
+- [A Year of AI Subscriptions Before the First Sale — An Indie Developer’s 2026 Budget](https://dev.to/xiaodong_zhang_bd8dc835b3/a-year-of-ai-subscriptions-before-the-first-sale-an-indie-developers-2026-budget-1dhp)
 <!-- BLOG-POST-LIST:END -->
 
 
