@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Visual Review for Playwright in GitHub Actions Pull Requests](https://dev.to/rennechr/visual-review-for-playwright-in-github-actions-pull-requests-382g)
-- [What AI visibility &lpar;GEO&rpar; tools cost in 2026: published prices of 17 tools](https://dev.to/avirel/what-ai-visibility-geo-tools-cost-in-2026-published-prices-of-17-tools-2m4n)
-- [AI Agent Failure Recovery Is an OS Property](https://dev.to/mutageniclabs/ai-agent-failure-recovery-is-an-os-property-3127)
-- [Why AI Forgets Mid-Chat: Tokens, Context Windows &amp; the &quot;Office Desk&quot; Model &lpar;AI for Noobs Ep. 4&rpar;](https://dev.to/juno_08ca200da8eaaaa4a819/why-ai-forgets-mid-chat-tokens-context-windows-the-office-desk-model-ai-for-noobs-ep-4-3n87)
+- [Common Git Mistakes Beginners Make &lpar;And How to Fix Them&rpar;](https://dev.to/asifur_rahman/common-git-mistakes-beginners-make-and-how-to-fix-them-3hgc)
+- [How to Automate Daily FDA/CPSC/EU Product Recall &amp; OFAC/UK Sanctions Monitoring in n8n &lpar;Free 18-Node Workflow JSON&rpar;](https://dev.to/govtendersdata/how-to-automate-daily-fdacpsceu-product-recall-ofacuk-sanctions-monitoring-in-n8n-free-5dg8)
+- [Why I Built a Disk &amp; RAM Cleanup Skill Without Python &lpar;and Why &quot;Free RAM&quot; Apps Lie&rpar;](https://dev.to/omar-aloush/why-i-built-a-disk-ram-cleanup-skill-without-python-and-why-free-ram-apps-lie-46p2)
+- [إزاي تطلق ميزة لعميل واحد من غير ما تنزّل نسخة جديدة للكل](https://dev.to/rayaflow/zy-ttlq-myz-lmyl-whd-mn-gyr-m-tnzwl-nskh-jdyd-llkl-2m63)
 <!-- BLOG-POST-LIST:END -->
 
 
