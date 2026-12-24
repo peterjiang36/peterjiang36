@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [I measured the first-load size of 10 React rich text editors](https://dev.to/tszones/i-measured-the-first-load-size-of-10-react-rich-text-editors-jkp)
-- [I ran VoiceOver on 50 components. Empty required fields were announced as invalid](https://dev.to/petrilahdelma/i-ran-voiceover-on-50-components-empty-required-fields-were-announced-as-invalid-5dg6)
-- [Finding Form Errors VoiceOver Never Reads: A Console Check, Accessibility Tree Audit, and Common Mistakes](https://dev.to/a11y_practice_be4b9244508/finding-form-errors-voiceover-never-reads-a-console-check-accessibility-tree-audit-and-common-koc)
-- [Tailscale Funnel on your own domain: why the CNAME trick fails, and the Caddy front that works](https://dev.to/ricco020/tailscale-funnel-on-your-own-domain-why-the-cname-trick-fails-and-the-caddy-front-that-works-17f2)
+- [Preventing JWT Authentication Bypass: Static AST Auditing, Dynamic Probing, and Architectural Limits in PyJWT](https://dev.to/toai/preventing-jwt-authentication-bypass-static-ast-auditing-dynamic-probing-and-architectural-5cm9)
+- [Pausing other Android timers while a full-screen prompt is up: an event channel, DataStore snapshots, and crash recovery](https://dev.to/tryreclaim/pausing-other-android-timers-while-a-full-screen-prompt-is-up-an-event-channel-datastore-1p48)
+- [How to Pack LLM Fine-Tuning Examples Without Cross-Contamination](https://dev.to/theaicommit/how-to-pack-llm-fine-tuning-examples-without-cross-contamination-1ona)
+- [Shipping an Academic CV Template: Word Files as Code, Honest Previews and No Double Charges](https://dev.to/jay_statementlab/shipping-an-academic-cv-template-word-files-as-code-honest-previews-and-no-double-charges-28fi)
 <!-- BLOG-POST-LIST:END -->
 
 
