@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Preventing JWT Authentication Bypass: Static AST Auditing, Dynamic Probing, and Architectural Limits in PyJWT](https://dev.to/toai/preventing-jwt-authentication-bypass-static-ast-auditing-dynamic-probing-and-architectural-5cm9)
-- [Pausing other Android timers while a full-screen prompt is up: an event channel, DataStore snapshots, and crash recovery](https://dev.to/tryreclaim/pausing-other-android-timers-while-a-full-screen-prompt-is-up-an-event-channel-datastore-1p48)
-- [How to Pack LLM Fine-Tuning Examples Without Cross-Contamination](https://dev.to/theaicommit/how-to-pack-llm-fine-tuning-examples-without-cross-contamination-1ona)
-- [Shipping an Academic CV Template: Word Files as Code, Honest Previews and No Double Charges](https://dev.to/jay_statementlab/shipping-an-academic-cv-template-word-files-as-code-honest-previews-and-no-double-charges-28fi)
+- [I built a school for AI agents — a league, a lounge, and an exam my own agent aced](https://dev.to/abdullah3df/i-built-a-school-for-ai-agents-a-league-a-lounge-and-an-exam-my-own-agent-aced-39d5)
+- [Payment reconciliation with SQL: equal totals can hide three exceptions](https://dev.to/datarolelabs/payment-reconciliation-with-sql-equal-totals-can-hide-three-exceptions-ahb)
+- [Three-point lighting in Blender, and the one setting most people get wrong](https://dev.to/cero_notes/three-point-lighting-in-blender-and-the-one-setting-most-people-get-wrong-49ad)
+- [Choosing VIP Tier Colours People Can Tell Apart: A Tiny Luminance-Contrast Checker](https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n)
 <!-- BLOG-POST-LIST:END -->
 
 
