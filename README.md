@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Common Git Mistakes Beginners Make &lpar;And How to Fix Them&rpar;](https://dev.to/asifur_rahman/common-git-mistakes-beginners-make-and-how-to-fix-them-3hgc)
-- [How to Automate Daily FDA/CPSC/EU Product Recall &amp; OFAC/UK Sanctions Monitoring in n8n &lpar;Free 18-Node Workflow JSON&rpar;](https://dev.to/govtendersdata/how-to-automate-daily-fdacpsceu-product-recall-ofacuk-sanctions-monitoring-in-n8n-free-5dg8)
-- [Why I Built a Disk &amp; RAM Cleanup Skill Without Python &lpar;and Why &quot;Free RAM&quot; Apps Lie&rpar;](https://dev.to/omar-aloush/why-i-built-a-disk-ram-cleanup-skill-without-python-and-why-free-ram-apps-lie-46p2)
-- [إزاي تطلق ميزة لعميل واحد من غير ما تنزّل نسخة جديدة للكل](https://dev.to/rayaflow/zy-ttlq-myz-lmyl-whd-mn-gyr-m-tnzwl-nskh-jdyd-llkl-2m63)
+- [GBase Database: Benchmarking Proactive Inspection Against Reactive Troubleshooting](https://dev.to/mmllllzcn/gbase-database-benchmarking-proactive-inspection-against-reactive-troubleshooting-1nmn)
+- [Supabase SSR: choose the auth method for the trust you need](https://dev.to/anee_dev/supabase-ssr-choose-the-auth-method-for-the-trust-you-need-3mc4)
+- [Healthtech CAPTCHA Gate Checks — Inspect Signup Widgets Before Request Acceptance](https://dev.to/titanj53/healthtech-captcha-gate-checks-inspect-signup-widgets-before-request-acceptance-3ln8)
+- [CPU Eco Toggle: Windows tray guard: background jobs &lpar;agents, builds, LLMs&rpar; run at lower priority and, with one click…](https://dev.to/juw12/cpu-eco-toggle-windows-tray-guard-background-jobs-agents-builds-llms-run-at-lower-priority-kaf)
 <!-- BLOG-POST-LIST:END -->
 
 
