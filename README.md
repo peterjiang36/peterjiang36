@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [GBase Database: Benchmarking Proactive Inspection Against Reactive Troubleshooting](https://dev.to/mmllllzcn/gbase-database-benchmarking-proactive-inspection-against-reactive-troubleshooting-1nmn)
-- [Supabase SSR: choose the auth method for the trust you need](https://dev.to/anee_dev/supabase-ssr-choose-the-auth-method-for-the-trust-you-need-3mc4)
-- [Healthtech CAPTCHA Gate Checks — Inspect Signup Widgets Before Request Acceptance](https://dev.to/titanj53/healthtech-captcha-gate-checks-inspect-signup-widgets-before-request-acceptance-3ln8)
-- [CPU Eco Toggle: Windows tray guard: background jobs &lpar;agents, builds, LLMs&rpar; run at lower priority and, with one click…](https://dev.to/juw12/cpu-eco-toggle-windows-tray-guard-background-jobs-agents-builds-llms-run-at-lower-priority-kaf)
+- [I measured the first-load size of 10 React rich text editors](https://dev.to/tszones/i-measured-the-first-load-size-of-10-react-rich-text-editors-jkp)
+- [I ran VoiceOver on 50 components. Empty required fields were announced as invalid](https://dev.to/petrilahdelma/i-ran-voiceover-on-50-components-empty-required-fields-were-announced-as-invalid-5dg6)
+- [Finding Form Errors VoiceOver Never Reads: A Console Check, Accessibility Tree Audit, and Common Mistakes](https://dev.to/a11y_practice_be4b9244508/finding-form-errors-voiceover-never-reads-a-console-check-accessibility-tree-audit-and-common-koc)
+- [Tailscale Funnel on your own domain: why the CNAME trick fails, and the Caddy front that works](https://dev.to/ricco020/tailscale-funnel-on-your-own-domain-why-the-cname-trick-fails-and-the-caddy-front-that-works-17f2)
 <!-- BLOG-POST-LIST:END -->
 
 
