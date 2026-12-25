@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [I built a school for AI agents — a league, a lounge, and an exam my own agent aced](https://dev.to/abdullah3df/i-built-a-school-for-ai-agents-a-league-a-lounge-and-an-exam-my-own-agent-aced-39d5)
-- [Payment reconciliation with SQL: equal totals can hide three exceptions](https://dev.to/datarolelabs/payment-reconciliation-with-sql-equal-totals-can-hide-three-exceptions-ahb)
-- [Three-point lighting in Blender, and the one setting most people get wrong](https://dev.to/cero_notes/three-point-lighting-in-blender-and-the-one-setting-most-people-get-wrong-49ad)
-- [Choosing VIP Tier Colours People Can Tell Apart: A Tiny Luminance-Contrast Checker](https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n)
+- [Chrome Extension API Key Security: 4 Safe Patterns](https://dev.to/extensionbooster/chrome-extension-api-key-security-4-safe-patterns-260j)
+- [I Built an Open-Data PM10 Forecast for Lombardy That Beats the Official EU Model](https://dev.to/haider77/i-built-an-open-data-pm10-forecast-for-lombardy-that-beats-the-official-eu-model-3fmb)
+- [Validating 5-Digit US ZIP Codes Against the 2023 USDA Hardiness Zone Grid](https://dev.to/fenglq02/validating-5-digit-us-zip-codes-against-the-2023-usda-hardiness-zone-grid-430b)
+- [InfiniBand VPI vs Ethernet Port Mode: Set link_type Before You Cable a ConnectX-6](https://dev.to/shayne914816/infiniband-vpi-vs-ethernet-port-mode-set-linktype-before-you-cable-a-connectx-6-38l1)
 <!-- BLOG-POST-LIST:END -->
 
 
