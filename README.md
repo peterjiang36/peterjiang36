@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Stop AI Agents Charging Twice: Idempotent Tools in Python](https://dev.to/toolbit_ai/stop-ai-agents-charging-twice-idempotent-tools-in-python-3le4)
-- [CREATE2 deposit addresses: how a self-hosted crypto gateway gives every customer a contract before deploying it](https://dev.to/coldtill/create2-deposit-addresses-how-a-self-hosted-crypto-gateway-gives-every-customer-a-contract-before-13fa)
-- [TraceLedger: finding wasted model calls in a CSV audit agent with Sentry](https://dev.to/ran_40/traceledger-finding-wasted-model-calls-in-a-csv-audit-agent-with-sentry-37an)
-- [Reserving Budget Across Concurrent Requests: Preventing Double-Spend on a Shared Ceiling](https://dev.to/aieras2026/reserving-budget-across-concurrent-requests-preventing-double-spend-on-a-shared-ceiling-2npn)
+- [Why We Stopped Prompting an 11,000-Token Spec and Fine-Tuned a 9B Model Instead](https://dev.to/wzohny/why-we-stopped-prompting-an-11000-token-spec-and-fine-tuned-a-9b-model-instead-2oki)
+- [After DeepSeek V4 Flash: Rethinking Your Default LLM Provider](https://dev.to/tahazemmouri/after-deepseek-v4-flash-rethinking-your-default-llm-provider-3hn4)
+- [How to Validate and Format JSON Using JavaScript Without External Libraries](https://dev.to/toolnestutility/how-to-validate-and-format-json-using-javascript-without-external-libraries-4l7n)
+- [Preventing Replay Breakage in Durable Execution &lpar;Re-Audit&rpar;: 14 Live-Checked Specs for Temporal, Restate, Inngest, and Workflows](https://dev.to/kanta13jp1/preventing-replay-breakage-in-durable-execution-re-audit-14-live-checked-specs-for-temporal-h7o)
 <!-- BLOG-POST-LIST:END -->
 
 
