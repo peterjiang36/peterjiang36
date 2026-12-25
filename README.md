@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Why We Stopped Prompting an 11,000-Token Spec and Fine-Tuned a 9B Model Instead](https://dev.to/wzohny/why-we-stopped-prompting-an-11000-token-spec-and-fine-tuned-a-9b-model-instead-2oki)
-- [After DeepSeek V4 Flash: Rethinking Your Default LLM Provider](https://dev.to/tahazemmouri/after-deepseek-v4-flash-rethinking-your-default-llm-provider-3hn4)
-- [How to Validate and Format JSON Using JavaScript Without External Libraries](https://dev.to/toolnestutility/how-to-validate-and-format-json-using-javascript-without-external-libraries-4l7n)
-- [Preventing Replay Breakage in Durable Execution &lpar;Re-Audit&rpar;: 14 Live-Checked Specs for Temporal, Restate, Inngest, and Workflows](https://dev.to/kanta13jp1/preventing-replay-breakage-in-durable-execution-re-audit-14-live-checked-specs-for-temporal-h7o)
+- [Nemotron-Labs Cascade-3-30B-A3B Quantization &amp; VRAM Matrix: Q3 vs Q4 vs Q8 vs FP16 on 16GB, 24GB &amp; 32GB GPUs](https://dev.to/woojinlim530/nemotron-labs-cascade-3-30b-a3b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb--42op)
+- [How to Patch Rejetto HFS and TYPO3 After CISA&#39;s November 30 KEV Additions](https://dev.to/mango7777/how-to-patch-rejetto-hfs-and-typo3-after-cisas-november-30-kev-additions-9aj)
+- [Wie viele Paarvergleiche braucht man, um zwei LLMs zu unterscheiden?](https://dev.to/bestaitools-de/wie-viele-paarvergleiche-braucht-man-um-zwei-llms-zu-unterscheiden-267p)
+- [Counting MonkeyAI Model Grants by Group: A Five-Member Hand Check](https://dev.to/devpy_9520/counting-monkeyai-model-grants-by-group-a-five-member-hand-check-3l2c)
 <!-- BLOG-POST-LIST:END -->
 
 
