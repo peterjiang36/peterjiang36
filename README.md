@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Nemotron-Labs Cascade-3-30B-A3B Quantization &amp; VRAM Matrix: Q3 vs Q4 vs Q8 vs FP16 on 16GB, 24GB &amp; 32GB GPUs](https://dev.to/woojinlim530/nemotron-labs-cascade-3-30b-a3b-quantization-vram-matrix-q3-vs-q4-vs-q8-vs-fp16-on-16gb-24gb--42op)
-- [How to Patch Rejetto HFS and TYPO3 After CISA&#39;s November 30 KEV Additions](https://dev.to/mango7777/how-to-patch-rejetto-hfs-and-typo3-after-cisas-november-30-kev-additions-9aj)
-- [Wie viele Paarvergleiche braucht man, um zwei LLMs zu unterscheiden?](https://dev.to/bestaitools-de/wie-viele-paarvergleiche-braucht-man-um-zwei-llms-zu-unterscheiden-267p)
-- [Counting MonkeyAI Model Grants by Group: A Five-Member Hand Check](https://dev.to/devpy_9520/counting-monkeyai-model-grants-by-group-a-five-member-hand-check-3l2c)
+- [How to Add Backpressure to Instagram DM Automation &lpar;2026&rpar;](https://dev.to/peter11241342/how-to-add-backpressure-to-instagram-dm-automation-2026-ecc)
+- [When a form says your JPEG is too small: padding it without changing a pixel](https://dev.to/mayank_sharma_27/when-a-form-says-your-jpeg-is-too-small-padding-it-without-changing-a-pixel-49hp)
+- [iOS 16 / 17 / 27 App Compatibility Matrix &lpar;2026-12-25 Benchmark&rpar;](https://dev.to/ipalibios/ios-16-17-27-app-compatibility-matrix-2026-12-25-benchmark-1ph1)
+- [My voice agent repeated every sentence](https://dev.to/yctroxphqmin/my-voice-agent-repeated-every-sentence-14kl)
 <!-- BLOG-POST-LIST:END -->
 
 
