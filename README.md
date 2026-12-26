@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [How DeepSeek V4 Runs 1.6T Parameters on 3% Compute](https://dev.to/doogal/how-deepseek-v4-runs-16t-parameters-on-3-compute-k75)
-- [Generating Random Dates in JavaScript Without the Bias](https://dev.to/toolguides/generating-random-dates-in-javascript-without-the-bias-1aaj)
-- [Separate Normalization Noise From Real Model Edits Before Approval](https://dev.to/oscarandersson418/separate-normalization-noise-from-real-model-edits-before-approval-3m2f)
-- [Where a Java String Index Stops](https://dev.to/juste_pakou/where-a-java-string-index-stops-47ac)
+- [Why Scribe PDF Exports Fail Compliance Audits &lpar;and How to Wrap SOPs in Valid SCORM 1.2 / 2004&rpar;](https://dev.to/docscorm/why-scribe-pdf-exports-fail-compliance-audits-and-how-to-wrap-sops-in-valid-scorm-12-2004-3la0)
+- [Stop AI Coding Agents from Leaking API Keys &amp; Unsafe MCP Configs: Zero-Echo Secret Scanner + SARIF &lpar;MIT&rpar;](https://dev.to/chaladshop/stop-ai-coding-agents-from-leaking-api-keys-unsafe-mcp-configs-zero-echo-secret-scanner-sarif-3p9d)
+- [Why Black Rectangles Don&#39;t Redact PDFs: %%EOF Revision Leaks, Pixel-Burn Verification, and CSP connect-src &#39;none&#39;](https://dev.to/utilvo/why-black-rectangles-dont-redact-pdfs-eof-revision-leaks-pixel-burn-verification-and-csp-31ho)
+- [How Theme Detectors Analyze WordPress Site | Shiv Parmar](https://dev.to/shiv_parmar/how-theme-detectors-analyze-wordpress-site-shiv-parmar-53ge)
 <!-- BLOG-POST-LIST:END -->
 
 
