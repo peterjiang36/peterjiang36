@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Why Scribe PDF Exports Fail Compliance Audits &lpar;and How to Wrap SOPs in Valid SCORM 1.2 / 2004&rpar;](https://dev.to/docscorm/why-scribe-pdf-exports-fail-compliance-audits-and-how-to-wrap-sops-in-valid-scorm-12-2004-3la0)
-- [Stop AI Coding Agents from Leaking API Keys &amp; Unsafe MCP Configs: Zero-Echo Secret Scanner + SARIF &lpar;MIT&rpar;](https://dev.to/chaladshop/stop-ai-coding-agents-from-leaking-api-keys-unsafe-mcp-configs-zero-echo-secret-scanner-sarif-3p9d)
-- [Why Black Rectangles Don&#39;t Redact PDFs: %%EOF Revision Leaks, Pixel-Burn Verification, and CSP connect-src &#39;none&#39;](https://dev.to/utilvo/why-black-rectangles-dont-redact-pdfs-eof-revision-leaks-pixel-burn-verification-and-csp-31ho)
-- [How Theme Detectors Analyze WordPress Site | Shiv Parmar](https://dev.to/shiv_parmar/how-theme-detectors-analyze-wordpress-site-shiv-parmar-53ge)
+- [Game Catalog Documents: LLM API Batch Summaries for Provider Portability](https://dev.to/daltonreed1289/game-catalog-documents-llm-api-batch-summaries-for-provider-portability-cgf)
+- [A Developer Checklist for CVE-2026-160131 in @smenikdov/libreoffice-convert](https://dev.to/stark_zhuang_df5076f35c68/a-developer-checklist-for-cve-2026-160131-in-smenikdovlibreoffice-convert-33b0)
+- [My AI agent got it right 5 times out of 5. My own code rejected it every time.](https://dev.to/dedicated_builder/my-ai-agent-got-it-right-5-times-out-of-5-my-own-code-rejected-it-every-time-2lcf)
+- [Python Signup CAPTCHA Widget: Prefer Verification Over Rendering Before Public Submission](https://dev.to/lorenzholm3752/python-signup-captcha-widget-prefer-verification-over-rendering-before-public-submission-23do)
 <!-- BLOG-POST-LIST:END -->
 
 
