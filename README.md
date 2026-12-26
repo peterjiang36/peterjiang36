@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Add Backpressure to Instagram DM Automation &lpar;2026&rpar;](https://dev.to/peter11241342/how-to-add-backpressure-to-instagram-dm-automation-2026-ecc)
-- [When a form says your JPEG is too small: padding it without changing a pixel](https://dev.to/mayank_sharma_27/when-a-form-says-your-jpeg-is-too-small-padding-it-without-changing-a-pixel-49hp)
-- [iOS 16 / 17 / 27 App Compatibility Matrix &lpar;2026-12-25 Benchmark&rpar;](https://dev.to/ipalibios/ios-16-17-27-app-compatibility-matrix-2026-12-25-benchmark-1ph1)
-- [My voice agent repeated every sentence](https://dev.to/yctroxphqmin/my-voice-agent-repeated-every-sentence-14kl)
+- [How DeepSeek V4 Runs 1.6T Parameters on 3% Compute](https://dev.to/doogal/how-deepseek-v4-runs-16t-parameters-on-3-compute-k75)
+- [Generating Random Dates in JavaScript Without the Bias](https://dev.to/toolguides/generating-random-dates-in-javascript-without-the-bias-1aaj)
+- [Separate Normalization Noise From Real Model Edits Before Approval](https://dev.to/oscarandersson418/separate-normalization-noise-from-real-model-edits-before-approval-3m2f)
+- [Where a Java String Index Stops](https://dev.to/juste_pakou/where-a-java-string-index-stops-47ac)
 <!-- BLOG-POST-LIST:END -->
 
 
