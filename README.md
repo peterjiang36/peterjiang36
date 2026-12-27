@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Mobile Game Development in 2026: What We Are Taking Into 2027](https://dev.to/oceanviewgames/mobile-game-development-in-2026-what-we-are-taking-into-2027-4gi2)
-- [How to Budget for an Agent That Hits Its Step Limit](https://dev.to/deanlee/how-to-budget-for-an-agent-that-hits-its-step-limit-4515)
-- [[Boost]](https://dev.to/khaybee09/-50p8)
-- [dots.ocr&#39;s Gradio script panel turned a demo sandbox into unauthenticated Python execution](https://dev.to/nathanieldunderwood/dotsocrs-gradio-script-panel-turned-a-demo-sandbox-into-unauthenticated-python-execution-3edb)
+- [What I learned shipping 7 zero-server micro-SaaS apps on Cloudflare Pages + Functions](https://dev.to/crawlslim_dev/what-i-learned-shipping-7-zero-server-micro-saas-apps-on-cloudflare-pages-functions-d65)
+- [Recraft vs Ideogram for Developers: SVG Vectors vs Text-Perfect Posters &lpar;2026&rpar;](https://dev.to/artificial_intelligencef/recraft-vs-ideogram-for-developers-svg-vectors-vs-text-perfect-posters-2026-2fbl)
+- [11 motori STL binari in TypeScript nel browser per la stampa 3D &lpar;litofanie, taglio piano e svuotamento&rpar;](https://dev.to/almighty3d/11-motori-stl-binari-in-typescript-nel-browser-per-la-stampa-3d-litofanie-taglio-piano-e-kkj)
+- [Two things I got wrong when I made GitHub history play as a video](https://dev.to/shtefcs/two-things-i-got-wrong-when-i-made-github-history-play-as-a-video-24n4)
 <!-- BLOG-POST-LIST:END -->
 
 
