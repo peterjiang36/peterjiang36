@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Game Catalog Documents: LLM API Batch Summaries for Provider Portability](https://dev.to/daltonreed1289/game-catalog-documents-llm-api-batch-summaries-for-provider-portability-cgf)
-- [A Developer Checklist for CVE-2026-160131 in @smenikdov/libreoffice-convert](https://dev.to/stark_zhuang_df5076f35c68/a-developer-checklist-for-cve-2026-160131-in-smenikdovlibreoffice-convert-33b0)
-- [My AI agent got it right 5 times out of 5. My own code rejected it every time.](https://dev.to/dedicated_builder/my-ai-agent-got-it-right-5-times-out-of-5-my-own-code-rejected-it-every-time-2lcf)
-- [Python Signup CAPTCHA Widget: Prefer Verification Over Rendering Before Public Submission](https://dev.to/lorenzholm3752/python-signup-captcha-widget-prefer-verification-over-rendering-before-public-submission-23do)
+- [Mobile Game Development in 2026: What We Are Taking Into 2027](https://dev.to/oceanviewgames/mobile-game-development-in-2026-what-we-are-taking-into-2027-4gi2)
+- [How to Budget for an Agent That Hits Its Step Limit](https://dev.to/deanlee/how-to-budget-for-an-agent-that-hits-its-step-limit-4515)
+- [[Boost]](https://dev.to/khaybee09/-50p8)
+- [dots.ocr&#39;s Gradio script panel turned a demo sandbox into unauthenticated Python execution](https://dev.to/nathanieldunderwood/dotsocrs-gradio-script-panel-turned-a-demo-sandbox-into-unauthenticated-python-execution-3edb)
 <!-- BLOG-POST-LIST:END -->
 
 
