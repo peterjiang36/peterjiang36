@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [We Scored 135 AI Slicer Runs From the G-code, Not From the Agent&#39;s Report](https://dev.to/techdraw/we-scored-135-ai-slicer-runs-from-the-g-code-not-from-the-agents-report-5dk)
-- [Idempotency keys stopped my double submit bug. Here is the small version I actually use](https://dev.to/juniorsir/idempotency-keys-stopped-my-double-submit-bug-here-is-the-small-version-i-actually-use-671)
-- [6 rooms, same question](https://dev.to/majidzeno/6-rooms-same-question-4kb1)
-- [context-xray: ncdu for Your AI Coding Agent&#39;s Context Window](https://dev.to/azidovex/context-xray-ncdu-for-your-ai-coding-agents-context-window-h1c)
+- [Designing permissions for a local-first desktop AI agent](https://dev.to/aifetchly_ai/designing-permissions-for-a-local-first-desktop-ai-agent-1k52)
+- [2 SadFile title matches barely scratch a critical execution-after-redirect exposure](https://dev.to/andreagomez/2-sadfile-title-matches-barely-scratch-a-critical-execution-after-redirect-exposure-1g80)
+- [FFmpeg afreqshift is not a pitch shifter, and even shift=0 raised my music&#39;s peak from 0.853 to 1.060](https://dev.to/aivideogt/ffmpeg-afreqshift-is-not-a-pitch-shifter-and-even-shift0-raised-my-musics-peak-from-0853-to-5gl3)
+- [PodDisruptionBudget: Why a Node Drain Can Evict Only 2 of 5 Pods &lpar;CKA Question&rpar;](https://dev.to/no_by/poddisruptionbudget-why-a-node-drain-can-evict-only-2-of-5-pods-cka-question-6p6)
 <!-- BLOG-POST-LIST:END -->
 
 
