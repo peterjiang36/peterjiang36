@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [What I learned shipping 7 zero-server micro-SaaS apps on Cloudflare Pages + Functions](https://dev.to/crawlslim_dev/what-i-learned-shipping-7-zero-server-micro-saas-apps-on-cloudflare-pages-functions-d65)
-- [Recraft vs Ideogram for Developers: SVG Vectors vs Text-Perfect Posters &lpar;2026&rpar;](https://dev.to/artificial_intelligencef/recraft-vs-ideogram-for-developers-svg-vectors-vs-text-perfect-posters-2026-2fbl)
-- [11 motori STL binari in TypeScript nel browser per la stampa 3D &lpar;litofanie, taglio piano e svuotamento&rpar;](https://dev.to/almighty3d/11-motori-stl-binari-in-typescript-nel-browser-per-la-stampa-3d-litofanie-taglio-piano-e-kkj)
-- [Two things I got wrong when I made GitHub history play as a video](https://dev.to/shtefcs/two-things-i-got-wrong-when-i-made-github-history-play-as-a-video-24n4)
+- [What Comes Next After Software Engineering?](https://dev.to/mohammad515253/what-comes-next-after-software-engineering-2437)
+- [Give Your AI Coding Assistant a Keyboard Test, Not an Accessibility Adjective](https://dev.to/gde/give-your-ai-coding-assistant-a-keyboard-test-not-an-accessibility-adjective-1e9d)
+- [Pretend to Be Asleep: shut your real eyes before mum opens the door](https://dev.to/dannwaneri/pretend-to-be-asleep-shut-your-real-eyes-before-mum-opens-the-door-2k9c)
+- [CodeRabbit vs SonarQube vs Lenscheck: three different answers to \&quot;is this PR safe?\&quot;](https://dev.to/ankushsinghgandhi/coderabbit-vs-sonarqube-vs-lenscheck-three-different-answers-to-is-this-pr-safe-3079)
 <!-- BLOG-POST-LIST:END -->
 
 
