@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [What Comes Next After Software Engineering?](https://dev.to/mohammad515253/what-comes-next-after-software-engineering-2437)
-- [Give Your AI Coding Assistant a Keyboard Test, Not an Accessibility Adjective](https://dev.to/gde/give-your-ai-coding-assistant-a-keyboard-test-not-an-accessibility-adjective-1e9d)
-- [Pretend to Be Asleep: shut your real eyes before mum opens the door](https://dev.to/dannwaneri/pretend-to-be-asleep-shut-your-real-eyes-before-mum-opens-the-door-2k9c)
-- [CodeRabbit vs SonarQube vs Lenscheck: three different answers to \&quot;is this PR safe?\&quot;](https://dev.to/ankushsinghgandhi/coderabbit-vs-sonarqube-vs-lenscheck-three-different-answers-to-is-this-pr-safe-3079)
+- [We Scored 135 AI Slicer Runs From the G-code, Not From the Agent&#39;s Report](https://dev.to/techdraw/we-scored-135-ai-slicer-runs-from-the-g-code-not-from-the-agents-report-5dk)
+- [Idempotency keys stopped my double submit bug. Here is the small version I actually use](https://dev.to/juniorsir/idempotency-keys-stopped-my-double-submit-bug-here-is-the-small-version-i-actually-use-671)
+- [6 rooms, same question](https://dev.to/majidzeno/6-rooms-same-question-4kb1)
+- [context-xray: ncdu for Your AI Coding Agent&#39;s Context Window](https://dev.to/azidovex/context-xray-ncdu-for-your-ai-coding-agents-context-window-h1c)
 <!-- BLOG-POST-LIST:END -->
 
 
