@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Why I Built a 66.6 KB Zero-Upload Single-HTML Context &amp; MCP Token Auditor &lpar;ContextDiet Zero&rpar;](https://dev.to/arukun_lab/why-i-built-a-666-kb-zero-upload-single-html-context-mcp-token-auditor-contextdiet-zero-1keb)
-- [7 Playwright Features Most Testers Don&#39;t Use &lpar;But Should&rpar;](https://dev.to/isha_kumargupta_01fbbf71/7-playwright-features-most-testers-dont-use-but-should-4hlf)
-- [Scaling ClickHouse: How to Handle High-Throughput Kafka Ingestion Without OOMs](https://dev.to/techjunky94/scaling-clickhouse-how-to-handle-high-throughput-kafka-ingestion-without-ooms-4p9j)
-- [When Chargebee Has Already Retried and the Renewal Still Is Not Paid](https://dev.to/swipeagain/when-chargebee-has-already-retried-and-the-renewal-still-is-not-paid-403b)
+- [Which of your pages have AI crawlers never fetched? Compare your sitemap with your access logs](https://dev.to/getvizibleonline/which-of-your-pages-have-ai-crawlers-never-fetched-compare-your-sitemap-with-your-access-logs-1b09)
+- [Managing Lambda Concurrency for Data Streams: Reserved vs Provisioned](https://dev.to/aniketsoni/managing-lambda-concurrency-for-data-streams-reserved-vs-provisioned-3igm)
+- [How to Export DynamoDB Data to S3 for Analytics](https://dev.to/aniketsoni/how-to-export-dynamodb-data-to-s3-for-analytics-5313)
+- [Benchmark: Reconciling 20,000 Shopify Orders Locally in ~370 ms &lpar;Offline, Zero Dependencies&rpar;](https://dev.to/rockengineai/benchmark-reconciling-20000-shopify-orders-locally-in-370-ms-offline-zero-dependencies-79a)
 <!-- BLOG-POST-LIST:END -->
 
 
