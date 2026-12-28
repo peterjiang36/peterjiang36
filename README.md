@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Designing permissions for a local-first desktop AI agent](https://dev.to/aifetchly_ai/designing-permissions-for-a-local-first-desktop-ai-agent-1k52)
-- [2 SadFile title matches barely scratch a critical execution-after-redirect exposure](https://dev.to/andreagomez/2-sadfile-title-matches-barely-scratch-a-critical-execution-after-redirect-exposure-1g80)
-- [FFmpeg afreqshift is not a pitch shifter, and even shift=0 raised my music&#39;s peak from 0.853 to 1.060](https://dev.to/aivideogt/ffmpeg-afreqshift-is-not-a-pitch-shifter-and-even-shift0-raised-my-musics-peak-from-0853-to-5gl3)
-- [PodDisruptionBudget: Why a Node Drain Can Evict Only 2 of 5 Pods &lpar;CKA Question&rpar;](https://dev.to/no_by/poddisruptionbudget-why-a-node-drain-can-evict-only-2-of-5-pods-cka-question-6p6)
+- [Why I Built a 66.6 KB Zero-Upload Single-HTML Context &amp; MCP Token Auditor &lpar;ContextDiet Zero&rpar;](https://dev.to/arukun_lab/why-i-built-a-666-kb-zero-upload-single-html-context-mcp-token-auditor-contextdiet-zero-1keb)
+- [7 Playwright Features Most Testers Don&#39;t Use &lpar;But Should&rpar;](https://dev.to/isha_kumargupta_01fbbf71/7-playwright-features-most-testers-dont-use-but-should-4hlf)
+- [Scaling ClickHouse: How to Handle High-Throughput Kafka Ingestion Without OOMs](https://dev.to/techjunky94/scaling-clickhouse-how-to-handle-high-throughput-kafka-ingestion-without-ooms-4p9j)
+- [When Chargebee Has Already Retried and the Renewal Still Is Not Paid](https://dev.to/swipeagain/when-chargebee-has-already-retried-and-the-renewal-still-is-not-paid-403b)
 <!-- BLOG-POST-LIST:END -->
 
 
