@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Meeting Room Deletion Explained — Access Checks for Marketplace Support Editors](https://dev.to/tatefletcher6754/meeting-room-deletion-explained-access-checks-for-marketplace-support-editors-4f28)
-- [How I score and route website leads with n8n, structured AI output and human review](https://dev.to/gowthamprakashm/how-i-score-and-route-website-leads-with-n8n-structured-ai-output-and-human-review-5cai)
-- [Parsing 31 Real Microsoft Outlook .pst and .ost Archives Locally in the Browser &lpar;0 Uploads, 819 ms&rpar;](https://dev.to/snapapp/parsing-31-real-microsoft-outlook-pst-and-ost-archives-locally-in-the-browser-0-uploads-819-ms-2pn)
-- [Come capire se un nuovo prompt batte davvero il vecchio, con Claude come giudice in osFoundry](https://dev.to/bbt-it/come-capire-se-un-nuovo-prompt-batte-davvero-il-vecchio-con-claude-come-giudice-in-osfoundry-36nc)
+- [SQLazy: Code Is Documentation, the Logic Behind AI Programming](https://dev.to/esproc_spl/sqlazy-code-is-documentation-the-logic-behind-ai-programming-2ik9)
+- [I checked 819 old n8n exports against 3.0: 76% break, and the most common cause isn&#39;t AI](https://dev.to/eakinshin/i-checked-819-old-n8n-exports-against-30-76-break-and-the-most-common-cause-isnt-ai-38pl)
+- [How to Track Amazon Product Prices on a Schedule with an API](https://dev.to/flowda_4a2cd8d85096d3a6a8/how-to-track-amazon-product-prices-on-a-schedule-with-an-api-1a8d)
+- [How I Built Sahayam: Multilingual Civic Welfare with Sarvam AI &amp; PostgreSQL](https://dev.to/dedeepya/how-i-built-sahayam-multilingual-civic-welfare-with-sarvam-ai-postgresql-259o)
 <!-- BLOG-POST-LIST:END -->
 
 
