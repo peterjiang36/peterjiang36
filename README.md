@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Which of your pages have AI crawlers never fetched? Compare your sitemap with your access logs](https://dev.to/getvizibleonline/which-of-your-pages-have-ai-crawlers-never-fetched-compare-your-sitemap-with-your-access-logs-1b09)
-- [Managing Lambda Concurrency for Data Streams: Reserved vs Provisioned](https://dev.to/aniketsoni/managing-lambda-concurrency-for-data-streams-reserved-vs-provisioned-3igm)
-- [How to Export DynamoDB Data to S3 for Analytics](https://dev.to/aniketsoni/how-to-export-dynamodb-data-to-s3-for-analytics-5313)
-- [Benchmark: Reconciling 20,000 Shopify Orders Locally in ~370 ms &lpar;Offline, Zero Dependencies&rpar;](https://dev.to/rockengineai/benchmark-reconciling-20000-shopify-orders-locally-in-370-ms-offline-zero-dependencies-79a)
+- [Meeting Room Deletion Explained — Access Checks for Marketplace Support Editors](https://dev.to/tatefletcher6754/meeting-room-deletion-explained-access-checks-for-marketplace-support-editors-4f28)
+- [How I score and route website leads with n8n, structured AI output and human review](https://dev.to/gowthamprakashm/how-i-score-and-route-website-leads-with-n8n-structured-ai-output-and-human-review-5cai)
+- [Parsing 31 Real Microsoft Outlook .pst and .ost Archives Locally in the Browser &lpar;0 Uploads, 819 ms&rpar;](https://dev.to/snapapp/parsing-31-real-microsoft-outlook-pst-and-ost-archives-locally-in-the-browser-0-uploads-819-ms-2pn)
+- [Come capire se un nuovo prompt batte davvero il vecchio, con Claude come giudice in osFoundry](https://dev.to/bbt-it/come-capire-se-un-nuovo-prompt-batte-davvero-il-vecchio-con-claude-come-giudice-in-osfoundry-36nc)
 <!-- BLOG-POST-LIST:END -->
 
 
