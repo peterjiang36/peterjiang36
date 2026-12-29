@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [SQLazy: Code Is Documentation, the Logic Behind AI Programming](https://dev.to/esproc_spl/sqlazy-code-is-documentation-the-logic-behind-ai-programming-2ik9)
-- [I checked 819 old n8n exports against 3.0: 76% break, and the most common cause isn&#39;t AI](https://dev.to/eakinshin/i-checked-819-old-n8n-exports-against-30-76-break-and-the-most-common-cause-isnt-ai-38pl)
-- [How to Track Amazon Product Prices on a Schedule with an API](https://dev.to/flowda_4a2cd8d85096d3a6a8/how-to-track-amazon-product-prices-on-a-schedule-with-an-api-1a8d)
-- [How I Built Sahayam: Multilingual Civic Welfare with Sarvam AI &amp; PostgreSQL](https://dev.to/dedeepya/how-i-built-sahayam-multilingual-civic-welfare-with-sarvam-ai-postgresql-259o)
+- [How to Build a Multi-Tenant SaaS Architecture That Does Not Leak Customer Data](https://dev.to/devico-solutions/how-to-build-a-multi-tenant-saas-architecture-that-does-not-leak-customer-data-mfj)
+- [Portafilter &amp; Basket Sizing Across 680 Espresso Machines: A Structured Spec Analysis](https://dev.to/oreldamari/portafilter-basket-sizing-across-680-espresso-machines-a-structured-spec-analysis-22lf)
+- [Java - FileReader, BufferedReader, FileWriter and BufferedWriter](https://dev.to/gowtham_s/java-filereader-bufferedreader-filewriter-and-bufferedwriter-2kn9)
+- [Compare Trip Planners on a Rainy-Day Change of Plans](https://dev.to/agentobserver/compare-trip-planners-on-a-rainy-day-change-of-plans-2a4j)
 <!-- BLOG-POST-LIST:END -->
 
 
