@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [IT Helpdesk Problems: 7 Common Help Desk Solutions](https://dev.to/geneveinformatique/it-helpdesk-problems-7-common-help-desk-solutions-4oo6)
-- [Getting SignatureDoesNotMatch from S3 and no idea why?](https://dev.to/renlesss/getting-signaturedoesnotmatch-from-s3-and-no-idea-why-3a6f)
-- [A free calibration log template for a small machine shop](https://dev.to/calibrationlog/a-free-calibration-log-template-for-a-small-machine-shop-4mla)
-- [The Barcode Passed the Check. It Was Still Wrong.](https://dev.to/krishapatel/the-barcode-passed-the-check-it-was-still-wrong-2hn7)
+- [Can you run Firecracker on a Mac? MicroVMs on Apple silicon explained](https://dev.to/drew_60e8126e2de2f177050e/can-you-run-firecracker-on-a-mac-microvms-on-apple-silicon-explained-49c8)
+- [How to Build a Pattern Scale Calculator with SVG and JavaScript](https://dev.to/evelynvance/how-to-build-a-pattern-scale-calculator-with-svg-and-javascript-4fnf)
+- [Why 3mm Living Hinges Snap: SVG Kerf Offset Math in JS](https://dev.to/owenmercer/why-3mm-living-hinges-snap-svg-kerf-offset-math-in-js-1m32)
+- [Which app should we build next ? A Google Play Store App Study.](https://dev.to/stan_nouchi/which-app-should-we-build-next-a-google-play-store-app-study-3h6)
 <!-- BLOG-POST-LIST:END -->
 
 
