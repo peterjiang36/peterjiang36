@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [For Long-Lived Services, a Compiled, Statically Typed Language Earns Its Keep](https://dev.to/chriscodes401/for-long-lived-services-a-compiled-statically-typed-language-earns-its-keep-k5b)
-- [New Member, Missing Model: A Two-List Access Check](https://dev.to/tariqkhalil440/new-member-missing-model-a-two-list-access-check-3k28)
-- [Your Benchmark Is Lying to You](https://dev.to/chriscodes401/your-benchmark-is-lying-to-you-56ie)
-- [Your Database Connection Pool Is Probably Too Big](https://dev.to/chriscodes401/your-database-connection-pool-is-probably-too-big-42dk)
+- [Why $/1M Token Tables Lie: Estimating Real Monthly LLM API Costs &lpar;With Caching&rpar;](https://dev.to/miller_8/why-1m-token-tables-lie-estimating-real-monthly-llm-api-costs-with-caching-36)
+- [CSV Exports That Break Imports: Encoding, Delimiters, and Leading Zeros](https://dev.to/getdigitrove/csv-exports-that-break-imports-encoding-delimiters-and-leading-zeros-16ha)
+- [Building the pipeline behind a song as a gift: questionnaire to MP3 and a private gift page](https://dev.to/jay_songletter/building-the-pipeline-behind-a-song-as-a-gift-questionnaire-to-mp3-and-a-private-gift-page-590f)
+- [The renewal price is the real price: two entry-level cloud deals in China, checked Dec 30](https://dev.to/mu5b/the-renewal-price-is-the-real-price-two-entry-level-cloud-deals-in-china-checked-dec-30-1n2a)
 <!-- BLOG-POST-LIST:END -->
 
 
