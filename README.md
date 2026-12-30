@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Why $/1M Token Tables Lie: Estimating Real Monthly LLM API Costs &lpar;With Caching&rpar;](https://dev.to/miller_8/why-1m-token-tables-lie-estimating-real-monthly-llm-api-costs-with-caching-36)
-- [CSV Exports That Break Imports: Encoding, Delimiters, and Leading Zeros](https://dev.to/getdigitrove/csv-exports-that-break-imports-encoding-delimiters-and-leading-zeros-16ha)
-- [Building the pipeline behind a song as a gift: questionnaire to MP3 and a private gift page](https://dev.to/jay_songletter/building-the-pipeline-behind-a-song-as-a-gift-questionnaire-to-mp3-and-a-private-gift-page-590f)
-- [The renewal price is the real price: two entry-level cloud deals in China, checked Dec 30](https://dev.to/mu5b/the-renewal-price-is-the-real-price-two-entry-level-cloud-deals-in-china-checked-dec-30-1n2a)
+- [IT Helpdesk Problems: 7 Common Help Desk Solutions](https://dev.to/geneveinformatique/it-helpdesk-problems-7-common-help-desk-solutions-4oo6)
+- [Getting SignatureDoesNotMatch from S3 and no idea why?](https://dev.to/renlesss/getting-signaturedoesnotmatch-from-s3-and-no-idea-why-3a6f)
+- [A free calibration log template for a small machine shop](https://dev.to/calibrationlog/a-free-calibration-log-template-for-a-small-machine-shop-4mla)
+- [The Barcode Passed the Check. It Was Still Wrong.](https://dev.to/krishapatel/the-barcode-passed-the-check-it-was-still-wrong-2hn7)
 <!-- BLOG-POST-LIST:END -->
 
 
