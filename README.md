@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [The Ansible Galaxy breach: how to check what you downloaded](https://dev.to/jpres_tes/the-ansible-galaxy-breach-how-to-check-what-you-downloaded-ffg)
-- [Why my Islamic app is free, has no ads, and asks for no account](https://dev.to/nasuhislamic/why-my-islamic-app-is-free-has-no-ads-and-asks-for-no-account-2epn)
-- [We removed Mitt Coach&#39;s monthly subscription — all boxing workouts and AI camera coaching are now free with ads](https://dev.to/cashroplatform/we-removed-mitt-coachs-monthly-subscription-all-boxing-workouts-and-ai-camera-coaching-are-now-1725)
-- [MonkeyAI Grant Snapshots: Diff the Editor, Don&#39;t Declare Access](https://dev.to/ayanadiallo445/monkeyai-grant-snapshots-diff-the-editor-dont-declare-access-432l)
+- [The Hidden Multiplier in Automation Billing &lpar;and When Self-Hosting Isn&#39;t Worth It&rpar;](https://dev.to/lion888/the-hidden-multiplier-in-automation-billing-and-when-self-hosting-isnt-worth-it-3ej2)
+- [타코 일섬 &lpar;タコ一閃&rpar; 무료 3D 문어 베기 브라우저 게임 공략: 4가지 빈틈과 1% 황금 문어](https://dev.to/conflicters_370f6b7ea6f25/tako-ilseom-tako-shan-muryo-3d-muneo-begi-beuraujeo-geim-gongryag-4gaji-binteumgwa-1-hwanggeum-muneo-1lbm)
+- [Tako Issen &lpar;タコ一閃&rpar;: Playing a 30-Second 3D Octopus Slash Game &amp; Finding All 4 Vulnerability Gaps](https://dev.to/conflicters_370f6b7ea6f25/tako-issen-tako-shan-playing-a-30-second-3d-octopus-slash-game-finding-all-4-vulnerability-gaps-4g6c)
+- [Secure RAG for AI Agents: Document Access Control in Multi-Tenant AI Assistants](https://dev.to/mayaaiassistant/secure-rag-for-ai-agents-document-access-control-in-multi-tenant-ai-assistants-1bi6)
 <!-- BLOG-POST-LIST:END -->
 
 
