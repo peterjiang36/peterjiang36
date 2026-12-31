@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [The Hotfix Stuck Behind Old Caches](https://dev.to/alexzsouz/the-hotfix-stuck-behind-old-caches-3dcn)
-- [三丰云免费云服务器实测：工单响应改为实测两小时，续期第七十三次之后](https://dev.to/lilika/san-feng-yun-mian-fei-yun-fu-wu-qi-shi-ce-gong-dan-xiang-ying-gai-wei-shi-ce-liang-xiao-shi-xu-qi-di-qi-shi-san-ci-zhi-hou-2pd3)
-- [I filled localStorage in Chrome, Firefox and Safari. Safari gives Urdu text half the space](https://dev.to/mariabk003ms/i-filled-localstorage-in-chrome-firefox-and-safari-safari-gives-urdu-text-half-the-space-1c14)
-- [My New Year&#39;s resolution is to invest more in my own me and make my work recognised publicly.](https://dev.to/hans-soni/my-new-years-resolution-is-to-invest-more-in-my-own-me-and-make-my-work-recognised-publicly-4mic)
+- [Como conectar o Muse ao Claude e passar tarefas de um para o outro](https://dev.to/offhandapp/como-conectar-o-muse-ao-claude-e-passar-tarefas-de-um-para-o-outro-1fi8)
+- [IA en empresas latinoamericanas: ahorro medible y nuevos ingresos en 2026](https://dev.to/hlo21/ia-en-empresas-latinoamericanas-ahorro-medible-y-nuevos-ingresos-en-2026-5bj0)
+- [Use Internet RDP Counts to Find Questions, Not Answers](https://dev.to/katherinewestbrook/use-internet-rdp-counts-to-find-questions-not-answers-1g2l)
+- [Counting 42,000 bricks in the browser: five lessons from a house planner](https://dev.to/asadkhanzarin/counting-42000-bricks-in-the-browser-five-lessons-from-a-house-planner-1k9k)
 <!-- BLOG-POST-LIST:END -->
 
 
