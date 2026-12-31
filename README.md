@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [The Hidden Multiplier in Automation Billing &lpar;and When Self-Hosting Isn&#39;t Worth It&rpar;](https://dev.to/lion888/the-hidden-multiplier-in-automation-billing-and-when-self-hosting-isnt-worth-it-3ej2)
-- [타코 일섬 &lpar;タコ一閃&rpar; 무료 3D 문어 베기 브라우저 게임 공략: 4가지 빈틈과 1% 황금 문어](https://dev.to/conflicters_370f6b7ea6f25/tako-ilseom-tako-shan-muryo-3d-muneo-begi-beuraujeo-geim-gongryag-4gaji-binteumgwa-1-hwanggeum-muneo-1lbm)
-- [Tako Issen &lpar;タコ一閃&rpar;: Playing a 30-Second 3D Octopus Slash Game &amp; Finding All 4 Vulnerability Gaps](https://dev.to/conflicters_370f6b7ea6f25/tako-issen-tako-shan-playing-a-30-second-3d-octopus-slash-game-finding-all-4-vulnerability-gaps-4g6c)
-- [Secure RAG for AI Agents: Document Access Control in Multi-Tenant AI Assistants](https://dev.to/mayaaiassistant/secure-rag-for-ai-agents-document-access-control-in-multi-tenant-ai-assistants-1bi6)
+- [The Hotfix Stuck Behind Old Caches](https://dev.to/alexzsouz/the-hotfix-stuck-behind-old-caches-3dcn)
+- [三丰云免费云服务器实测：工单响应改为实测两小时，续期第七十三次之后](https://dev.to/lilika/san-feng-yun-mian-fei-yun-fu-wu-qi-shi-ce-gong-dan-xiang-ying-gai-wei-shi-ce-liang-xiao-shi-xu-qi-di-qi-shi-san-ci-zhi-hou-2pd3)
+- [I filled localStorage in Chrome, Firefox and Safari. Safari gives Urdu text half the space](https://dev.to/mariabk003ms/i-filled-localstorage-in-chrome-firefox-and-safari-safari-gives-urdu-text-half-the-space-1c14)
+- [My New Year&#39;s resolution is to invest more in my own me and make my work recognised publicly.](https://dev.to/hans-soni/my-new-years-resolution-is-to-invest-more-in-my-own-me-and-make-my-work-recognised-publicly-4mic)
 <!-- BLOG-POST-LIST:END -->
 
 
