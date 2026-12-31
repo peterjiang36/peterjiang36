@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Can you run Firecracker on a Mac? MicroVMs on Apple silicon explained](https://dev.to/drew_60e8126e2de2f177050e/can-you-run-firecracker-on-a-mac-microvms-on-apple-silicon-explained-49c8)
-- [How to Build a Pattern Scale Calculator with SVG and JavaScript](https://dev.to/evelynvance/how-to-build-a-pattern-scale-calculator-with-svg-and-javascript-4fnf)
-- [Why 3mm Living Hinges Snap: SVG Kerf Offset Math in JS](https://dev.to/owenmercer/why-3mm-living-hinges-snap-svg-kerf-offset-math-in-js-1m32)
-- [Which app should we build next ? A Google Play Store App Study.](https://dev.to/stan_nouchi/which-app-should-we-build-next-a-google-play-store-app-study-3h6)
+- [The Ansible Galaxy breach: how to check what you downloaded](https://dev.to/jpres_tes/the-ansible-galaxy-breach-how-to-check-what-you-downloaded-ffg)
+- [Why my Islamic app is free, has no ads, and asks for no account](https://dev.to/nasuhislamic/why-my-islamic-app-is-free-has-no-ads-and-asks-for-no-account-2epn)
+- [We removed Mitt Coach&#39;s monthly subscription — all boxing workouts and AI camera coaching are now free with ads](https://dev.to/cashroplatform/we-removed-mitt-coachs-monthly-subscription-all-boxing-workouts-and-ai-camera-coaching-are-now-1725)
+- [MonkeyAI Grant Snapshots: Diff the Editor, Don&#39;t Declare Access](https://dev.to/ayanadiallo445/monkeyai-grant-snapshots-diff-the-editor-dont-declare-access-432l)
 <!-- BLOG-POST-LIST:END -->
 
 
