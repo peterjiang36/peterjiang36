@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Kubernetes Self-Healing Is Not the Same as Service Recovery](https://dev.to/aidevops/kubernetes-self-healing-is-not-the-same-as-service-recovery-56co)
-- [A delivery robot ran a red light, then fled the scene](https://dev.to/muhammad_mudassir_81/a-delivery-robot-ran-a-red-light-then-fled-the-scene-4j88)
-- [Многошаговые числовые запросы по таблицам в корпоративном RAG](https://dev.to/andrai_research/mnoghoshaghovyie-chislovyie-zaprosy-po-tablitsam-v-korporativnom-rag-1g97)
-- [Typing the Lira Sign ₺ Without Confusing It With the Pound](https://dev.to/blessing_pins/typing-the-lira-sign-without-confusing-it-with-the-pound-2l5c)
+- [Building a Multi-Tenant Compliance SaaS for UP Pharmacies with Next.js 15, Supabase &amp; a Forgiving CSV Parser](https://dev.to/amak_labs/building-a-multi-tenant-compliance-saas-for-up-pharmacies-with-nextjs-15-supabase-a-forgiving-4h1h)
+- [Using ElevenLabs in Electron Desktop Apps](https://dev.to/voice_developer/using-elevenlabs-in-electron-desktop-apps-311m)
+- [Why I Built a Native GPU PDF, EPUB &amp; Manga Reader in Blood &lpar;No Electron&rpar;](https://dev.to/hendryavila/why-i-built-a-native-gpu-pdf-epub-manga-reader-in-blood-no-electron-39l0)
+- [Secure the Repository collection resolution path](https://dev.to/fredericktolliver/secure-the-repository-collection-resolution-path-4kkp)
 <!-- BLOG-POST-LIST:END -->
 
 
