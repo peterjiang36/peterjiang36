@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [MonkeyAI Model Editor: Missing vs. Empty Grant Lists Look the Same](https://dev.to/codego_3211/monkeyai-model-editor-missing-vs-empty-grant-lists-look-the-same-1hn3)
-- [Notes, Folders, QR Codes and Chat in One App: নোট গুছিয়ে রাখার সহজ সিস্টেম](https://dev.to/mdshahinhossen/notes-folders-qr-codes-and-chat-in-one-app-nott-guchiyye-raakhaar-shj-sisttem-e3g)
-- [Why a Python set misses a harness BOM shortage](https://dev.to/eminencetopnotes/why-a-python-set-misses-a-harness-bom-shortage-1md)
-- [Spot-Size DPI Math &amp; Pass-Through ON: Fixing Muddy Wood and Ghost-Negative Black Slate Laser Photos](https://dev.to/mark_dai/spot-size-dpi-math-pass-through-on-fixing-muddy-wood-and-ghost-negative-black-slate-laser-photos-16jh)
+- [Kubernetes Self-Healing Is Not the Same as Service Recovery](https://dev.to/aidevops/kubernetes-self-healing-is-not-the-same-as-service-recovery-56co)
+- [A delivery robot ran a red light, then fled the scene](https://dev.to/muhammad_mudassir_81/a-delivery-robot-ran-a-red-light-then-fled-the-scene-4j88)
+- [Многошаговые числовые запросы по таблицам в корпоративном RAG](https://dev.to/andrai_research/mnoghoshaghovyie-chislovyie-zaprosy-po-tablitsam-v-korporativnom-rag-1g97)
+- [Typing the Lira Sign ₺ Without Confusing It With the Pound](https://dev.to/blessing_pins/typing-the-lira-sign-without-confusing-it-with-the-pound-2l5c)
 <!-- BLOG-POST-LIST:END -->
 
 
