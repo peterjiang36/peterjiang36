@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Como conectar o Muse ao Claude e passar tarefas de um para o outro](https://dev.to/offhandapp/como-conectar-o-muse-ao-claude-e-passar-tarefas-de-um-para-o-outro-1fi8)
-- [IA en empresas latinoamericanas: ahorro medible y nuevos ingresos en 2026](https://dev.to/hlo21/ia-en-empresas-latinoamericanas-ahorro-medible-y-nuevos-ingresos-en-2026-5bj0)
-- [Use Internet RDP Counts to Find Questions, Not Answers](https://dev.to/katherinewestbrook/use-internet-rdp-counts-to-find-questions-not-answers-1g2l)
-- [Counting 42,000 bricks in the browser: five lessons from a house planner](https://dev.to/asadkhanzarin/counting-42000-bricks-in-the-browser-five-lessons-from-a-house-planner-1k9k)
+- [MonkeyAI Model Editor: Missing vs. Empty Grant Lists Look the Same](https://dev.to/codego_3211/monkeyai-model-editor-missing-vs-empty-grant-lists-look-the-same-1hn3)
+- [Notes, Folders, QR Codes and Chat in One App: নোট গুছিয়ে রাখার সহজ সিস্টেম](https://dev.to/mdshahinhossen/notes-folders-qr-codes-and-chat-in-one-app-nott-guchiyye-raakhaar-shj-sisttem-e3g)
+- [Why a Python set misses a harness BOM shortage](https://dev.to/eminencetopnotes/why-a-python-set-misses-a-harness-bom-shortage-1md)
+- [Spot-Size DPI Math &amp; Pass-Through ON: Fixing Muddy Wood and Ghost-Negative Black Slate Laser Photos](https://dev.to/mark_dai/spot-size-dpi-math-pass-through-on-fixing-muddy-wood-and-ghost-negative-black-slate-laser-photos-16jh)
 <!-- BLOG-POST-LIST:END -->
 
 
