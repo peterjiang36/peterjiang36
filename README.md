@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Building a Multi-Tenant Compliance SaaS for UP Pharmacies with Next.js 15, Supabase &amp; a Forgiving CSV Parser](https://dev.to/amak_labs/building-a-multi-tenant-compliance-saas-for-up-pharmacies-with-nextjs-15-supabase-a-forgiving-4h1h)
-- [Using ElevenLabs in Electron Desktop Apps](https://dev.to/voice_developer/using-elevenlabs-in-electron-desktop-apps-311m)
-- [Why I Built a Native GPU PDF, EPUB &amp; Manga Reader in Blood &lpar;No Electron&rpar;](https://dev.to/hendryavila/why-i-built-a-native-gpu-pdf-epub-manga-reader-in-blood-no-electron-39l0)
-- [Secure the Repository collection resolution path](https://dev.to/fredericktolliver/secure-the-repository-collection-resolution-path-4kkp)
+- [I Open-Sourced Nonprofit GrowthOS: An AI Operating System for 501&lpar;c&rpar;&lpar;3&rpar; Nonprofits &amp; Federal Grants](https://dev.to/rjbizsolution23wq/i-open-sourced-nonprofit-growthos-an-ai-operating-system-for-501c3-nonprofits-federal-grants-1gkk)
+- [CVE-2026-19490: Patch planning for NetScaler Defenders](https://dev.to/katherinewestbrook/cve-2026-19490-patch-planning-for-netscaler-defenders-21l2)
+- [Day 10 of Building GEO from Zero: Google Still Shows 0 Indexed Pages—Yet 8 Bots Hit Us 877 Times &amp; Meta AI Sent a 46-Second Signup](https://dev.to/gw123/day-10-of-building-geo-from-zero-google-still-shows-0-indexed-pages-yet-8-bots-hit-us-877-times--16k4)
+- [How to answer &quot;Tell me about yourself&quot; in a software engineer interview &lpar;a 60-second formula + 3 examples&rpar;](https://dev.to/autoapplynow/how-to-answer-tell-me-about-yourself-in-a-software-engineer-interview-a-60-second-formula-3-571a)
 <!-- BLOG-POST-LIST:END -->
 
 
