@@ -74,10 +74,10 @@ For a deeper dive into my personal projects and work experience, feel free to ch
 ### :writing_hand: Blog Posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [How to collect jobs from Greenhouse, Lever, Ashby and SmartRecruiters into one CSV](https://dev.to/gleanwell/how-to-collect-jobs-from-greenhouse-lever-ashby-and-smartrecruiters-into-one-csv-1bi1)
-- [The best cache hit is the one that stops halfway](https://dev.to/pomereneio/the-best-cache-hit-is-the-one-that-stops-halfway-14eh)
-- [Why Prompt-Only Voice Support Agents Fail &lpar;and How to Architect One&rpar;](https://dev.to/tushar_bhardwaj/why-prompt-only-voice-support-agents-fail-and-how-to-architect-one-25e1)
-- [Does ChatGPT Ever Agree With Conspiracy Claims?](https://dev.to/antooooony/does-chatgpt-ever-agree-with-conspiracy-claims-co8)
+- [Indirect Prompt Injection: The Hidden AI Security Threat](https://dev.to/muthali/indirect-prompt-injection-the-hidden-ai-security-threat-2goi)
+- [Leading zeros disappear when a CSV opens in Excel? It is not your Python code](https://dev.to/mirangga_jakti_9a9e670a2c/leading-zeros-disappear-when-a-csv-opens-in-excel-it-is-not-your-python-code-5ehc)
+- [Four hourly totals, two windows. Why two liquidation sums?](https://dev.to/algorover1/four-hourly-totals-two-windows-why-two-liquidation-sums-op1)
+- [ERP-Schnittstelle: Welche Faktoren bestimmen die Kosten?](https://dev.to/hoaza/erp-schnittstelle-welche-faktoren-bestimmen-die-kosten-31lj)
 <!-- BLOG-POST-LIST:END -->
 
 
